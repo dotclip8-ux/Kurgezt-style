@@ -69,7 +69,7 @@ Time codes are written `CIV 3:22`. `study-047` means `refs/study-047.jpg`. **[OB
 5. Put each output frame beside its study frame and run section 10. Fix and render again.
 6. Add every bug you found and fixed to **Verified Lessons**.
 
-**Open these 30 frames first:** 001, 017, 023, 025, 034, 042, 047, 053, 075, 089, 109, 125, 129, 141, 149, 213 (CIV) · 271, 292, 327, 349, 401, 411, 431, 478 (NEP) · 532, 558, 590, 626, 645, 690 (DIE). Then motion-01, 02, 04, 05, 07, 16, 21.
+**Look at all study images before writing code. Start with these 30 frames:** 001, 017, 023, 025, 034, 042, 047, 053, 075, 089, 109, 125, 129, 141, 149, 213 (CIV) · 271, 292, 327, 349, 401, 411, 431, 478 (NEP) · 532, 558, 590, 626, 645, 690 (DIE). Then motion-01, 02, 04, 05, 07, 16, 21.
 
 **Study only, never copy:** some frames contain the channel's bird mascot (for example 626, top right), sponsor pages, product shots or logos. Take timing, colour and construction from the frames, not characters or brand items.
 

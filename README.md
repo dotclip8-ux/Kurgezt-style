@@ -7,13 +7,26 @@ Everything needed to make new videos in this style.
 | `kurzgesagt_style/SKILL.md` | the style rules and 47 Verified Lessons |
 | `kurzgesagt_style/engine/` | the newest code for drawing, motion, sound and rendering |
 | `kurzgesagt_style/refs/` | study frames, shot list and transcript |
+| `PROMPT.md` | the full, detailed video prompt |
 | `films/` | three finished films, each with its video and full source |
 
 ## Make a new video
 
 Give the AI this repo, your script and your audio, then say:
 
-> Read README.md, kurzgesagt_style/SKILL.md and kurzgesagt_style/engine/README.md. Make a new video from my script and audio.
+> Read README.md, kurzgesagt_style/SKILL.md and kurzgesagt_style/engine/README.md. Make a new video about [topic], [duration]. My script and audio are attached.
+
+## Rules that always apply
+
+- **Study first.** Read `SKILL.md` and look at **all** study images in `refs/` before writing any code.
+- **Code only.** Never use AI-generated images or videos, reference frames or screenshots in the video.
+- **Natural voice.** Never speed up or slow down the voice to fit (no `atempo`). Scene times come from the real audio lengths, measured with `ffprobe`.
+- **True 30 fps.** Every frame is drawn separately. Never repeat frames to fake a higher frame rate.
+- **Real characters.** Separate drawings for front, three-quarter, profile and rear views. No stick figures and no still pictures posing as animation.
+- **Honest review.** A separate critic grades with pass / revise / unverified only, with exact times. Fix, then review again.
+- **Deliver two files:** the finished MP4 and a ZIP with the full editable source code.
+
+The full version of these rules is in `PROMPT.md`.
 
 ## Steps for the AI
 
@@ -26,7 +39,7 @@ Give the AI this repo, your script and your audio, then say:
 4. Write `PLAN.md`, then design a **new cast, new sets and new scenes**. Do not copy anything from `films/`, `sets_examples/` or `refs/` into the video.
 5. Use the code in `engine/`, not the simpler code printed in `SKILL.md`. Follow every rule in Verified Lessons.
 6. Build and check: `bash compositor/check.sh`, stills, full render, sound, film. The commands are in `engine/README.md`.
-7. Review the film with a separate critic (`SKILL.md`, section 10), fix what it finds, and review again.
+7. Review the film with a separate critic (`SKILL.md`, section 10), fix what it finds, and review again. Then export the MP4 and the source ZIP.
 8. Add each new bug, its cause and its exact fix to Verified Lessons, and put shared code upgrades back into `kurzgesagt_style/engine/`.
 
 Keep this repo private: the pictures in `refs/` come from Kurzgesagt videos.
