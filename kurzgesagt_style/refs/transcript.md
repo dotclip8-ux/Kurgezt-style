@@ -1,0 +1,616 @@
+# Transcript (timestamped)
+
+Machine transcription (Whisper small.en, word timestamps) of the audio tracks. Names and technical terms may contain recognition errors; `[AD]` = sponsor or shop segment.
+
+## CIV — We Finally Know More About Humanity’s First Civilization
+
+2623 words, 291 segments, 178 words/min while speaking, 150 words/min over full runtime.
+
+- `0:00.14–0:04.34` You probably think you know human history, but you don't.
+- `0:04.98–0:07.32` What we know is only a fraction of the story.
+- `0:08.04–0:11.48` Much of the rest is invisible to us, like dark matter.
+- `0:12.00–0:14.98` We can't see it, only the effects of its presence.
+- `0:15.82–0:19.72` Invisible like the wind, silently shaking trees and leaves.
+- `0:21.18–0:26.42` Almost every trace of the most important chapter in our history has vanished and will forever stay hidden.
+- `0:26.82–0:28.80` We only see the world that emerged from it.
+- `0:29.64–0:33.28` The age when our ancestors underwent fundamental transformation,
+- `0:33.80–0:38.00` began cultivating the earth, built settlements and created civilization.
+- `0:38.82–0:43.06` We have no writing from this period, no words or eyewitness accounts.
+- `0:43.78–0:48.62` We don't know their names, how their world felt, sounded or tasted.
+- `0:49.32–0:53.22` Only traces in stone, bone and clay remain.
+- `0:54.10–0:59.38` But recently, with new techniques for DNA sequencing, dating ancient detritus,
+- `0:59.84–1:02.84` mathematical models, aerial and lidar archaeology,
+- `1:03.04–1:07.88` we're getting a faint idea of what this world might have looked and felt like.
+- `1:08.42–1:16.02` Let's use these newest insights, educated speculation and our imagination to visit the dark matter of our history.
+- `1:16.40–1:19.32` The time before a single word was written down.
+- `1:20.24–1:23.50` First, we need to change how we think about our past.
+- `1:24.16–1:27.96` It's sort of madness that we're all pretending to live in the year 2026.
+- `1:28.80–1:35.24` It awkwardly splits our history into a before and after at a rather random point in the grand scheme of things.
+- `1:36.68–1:40.60` 2026 years ago, humanity was very much deep in the middle of things.
+- `1:41.28–1:44.74` And this makes it harder to think about our past properly.
+- `1:45.36–1:48.40` The year zero should be where civilization began.
+- `1:48.40–1:52.50` 12,000 years ago, this is the start of the Holocene,
+- `1:52.88–1:56.30` our current geological period and the end of the last ice age,
+- `1:56.46–2:00.48` when Earth's climate turned from cold and erratic to warm and stable.
+- `2:01.46–2:07.54` The human era begins here, enabling our ancestors to lay the foundation for what it means to be human today.
+- `2:08.38–2:11.00` If we just add 10,000 years to our calendar,
+- `2:11.36–2:14.30` suddenly our perspective feels incredibly different.
+- `2:14.30–2:18.70` You, fellow human, are living in the year 12,026.
+- `2:19.96–2:23.70` You look back on over 12,000 years of history.
+- `2:24.54–2:28.00` And while the people living back then may seem impossibly distant,
+- `2:28.32–2:30.86` they were exactly the same as we are today.
+- `2:31.88–2:36.82` Modern humans experiencing the same emotions, wants and dreams.
+- `2:37.76–2:42.80` [AD] This is why every year we create our human era calendar that celebrates all of humanity.
+- `2:42.80–2:45.30` [AD] But more on that at the end of the video.
+- `2:46.06–2:50.74` OK, now that the stage is set, let's dive in to the dark matter of history,
+- `2:51.00–2:52.32` to where it all began.
+- `2:52.92–2:54.76` The beginning of civilization.
+- `2:55.80–2:57.64` The year zero of human history.
+- `2:58.86–3:01.84` In the hills of southern Anatolia and northern Syria,
+- `3:02.16–3:05.62` the first truly connected human cultural world emerges.
+- `3:06.48–3:10.30` This is Karahantemi, one of the first villages known to us.
+- `3:10.94–3:15.30` Today is the first day of our timeline, day one of the year zero.
+- `3:16.20–3:19.82` 12,026 years ago from you watching this.
+- `3:20.74–3:23.76` Hundreds of people have come together from tribes around the region
+- `3:23.76–3:26.66` for the greatest gathering in history so far,
+- `3:26.88–3:29.22` an epic event for everyone involved.
+- `3:30.18–3:33.86` They're celebrating the first great construction of humanity
+- `3:33.86–3:36.40` 7,000 years before the pyramids.
+- `3:36.40–3:40.74` How would they have felt if they'd known what it would lead to eventually?
+- `3:41.52–3:45.52` With tools of stone and wood, they begin to carve shapes into bedrock.
+- `3:46.22–3:50.28` T-shaped columns multiple meters high, decorated with strange animals.
+- `3:51.30–3:56.52` Naked humans proudly presenting their fertility figurines of birds or beasts.
+- `3:57.28–4:00.02` We don't know how exactly they did this or why.
+- `4:00.58–4:02.96` It's the first religion being born here.
+- `4:02.96–4:07.46` What are the names of the long-lost forgotten gods they're trying to please?
+- `4:08.08–4:12.48` Or are they just following a human desire to express their inner worlds?
+- `4:13.40–4:17.50` All we know for sure is that this is a project of epic scale for the Stone Age
+- `4:17.50–4:20.22` and the beginning of a new era for the whole planet.
+- `4:20.98–4:24.82` Never before did so many humans collaborate on something so hard.
+- `4:25.40–4:28.34` A brutal effort like this requires a lot of energy
+- `4:28.34–4:33.06` and a new kind of organization and specialization that's never existed before.
+- `4:33.72–4:40.50` While some carve bedrock all day, others gather grain, bake bread, brew beer or hunt antelopes
+- `4:40.50–4:42.84` to feed the builders of the new world.
+- `4:43.62–4:49.12` An avalanche of amazing progress is set in motion that will only gain speed from here.
+- `4:50.20–4:54.10` Over millennia, humans have learned that if you put the tasty parts in the ground,
+- `4:54.44–4:57.36` they come back again next year, larger, richer.
+- `4:58.04–5:02.74` Now, with the climate finally stable, communities start to cultivate them in earnest
+- `5:02.74–5:04.96` rather than simply gathering from the wild.
+- `5:05.72–5:08.66` Opening up the ground, ripping out plants they don't desire,
+- `5:09.00–5:13.02` sowing the food of today to have more in a distant tomorrow.
+- `5:13.96–5:20.60` The roots of agriculture are here with permanent settlements, community, ritual, belief all growing around it.
+- `5:21.16–5:26.24` At night, they come together in what must feel like cathedrals to drink beer, dance and sing,
+- `5:26.24–5:32.00` love each other, squabble and chant vows to unknown gods whose names we'll never know.
+- `5:32.78–5:36.44` This is why we think this is the true first millennium of our history.
+- `5:37.20–5:40.38` Among the people of Tash Tepele, a name that we've given them,
+- `5:40.58–5:44.12` a completely new way of life has emerged and is slowly spreading.
+- `5:44.96–5:49.06` More villages are emerging from which more epic constructions are started,
+- `5:49.46–5:52.38` like Gurbukli Tepe, the largest we've found so far.
+- `5:53.32–5:57.84` Slowly but steadily, farming turns from a seasonal activity into a lifestyle.
+- `5:58.44–6:03.60` And as it does, more food means more people, new specialists, longer trade networks,
+- `6:04.02–6:07.08` the first craftsmen, artists and overseers.
+- `6:07.94–6:10.16` From bread to living on dead ancestors.
+- `6:11.10–6:14.94` Ten thousand years ago, the third millennium of the human era begins.
+- `6:15.76–6:18.88` Perhaps five to ten million of us inhabit our world.
+- `6:20.12–6:21.36` Progress was not a straight line.
+- `6:21.36–6:24.94` Different communities experimented with different ways of living,
+- `6:25.46–6:28.52` and some paths succeeded while others disappeared.
+- `6:29.56–6:32.02` Exchange networks, already old, grow busier.
+- `6:32.62–6:36.30` Tools, beads, seashells and, above all, obsidian,
+- `6:36.78–6:39.86` the jet-black volcanic glass that flakes into razor edges,
+- `6:40.18–6:41.48` travel hundreds of kilometers.
+- `6:42.36–6:44.74` You could call it the black gold of the Stone Age.
+- `6:45.42–6:49.14` It ties distant villages into a single web of contact.
+- `6:49.94–6:52.70` The permanent villages grow larger and more elaborate.
+- `6:53.54–6:56.28` We don't know exactly why so many people clustered together,
+- `6:56.58–7:00.24` more hands for the harvest, kinships, festivals and prayers
+- `7:00.24–7:03.08` to forgotten gods, trade, safety and numbers.
+- `7:03.74–7:07.92` But the largest communities humans have ever formed emerge around this time.
+- `7:08.76–7:12.50` Let's travel west to Chattel Huyuk, a metropolis of hundreds of people,
+- `7:12.82–7:14.90` around 8,500 years ago.
+- `7:14.90–7:18.76` The village has a unique architecture and way of life.
+- `7:19.64–7:23.04` There are no streets or annies, only houses hugging each other closely,
+- `7:23.42–7:27.24` accessible only by wooden ladders and bridges and holes in their roofs.
+- `7:28.00–7:30.58` Surrounded by farmland and feral goats and sheep,
+- `7:30.94–7:32.70` the first animals raised for food.
+- `7:33.60–7:35.58` The insides were beautifully decorated.
+- `7:35.94–7:40.18` Paintings of animals adorn rooms, plastered ball skulls are set into walls,
+- `7:40.50–7:42.22` painted in striking red ochre.
+- `7:42.22–7:45.66` And figurines of animals and of naked females,
+- `7:46.08–7:50.42` maybe they were goddesses, maybe our ancestors just admired the female form
+- `7:50.42–7:53.04` as many of us do today, we don't know.
+- `7:53.66–7:57.24` Life in these houses feels eerily similar to our life today.
+- `7:58.34–8:01.62` Families ate meals of bread and nuts, ate cheese and drank beer,
+- `8:02.20–8:06.56` complained about a noisy neighbor or admired a strong lad who beat back a leopard.
+- `8:07.22–8:10.68` And they honored their dead in a well-fascinating way.
+- `8:10.68–8:15.98` If a loved one died, they buried them in their homes deep below the floorboards.
+- `8:16.74–8:20.76` After a few years, their bodies were zoomed and their heads removed,
+- `8:21.32–8:22.76` decorated and painted.
+- `8:23.52–8:25.52` Each one did it in their own unique way,
+- `8:25.76–8:29.70` some sculpting faces with plaster, others using colorful stones.
+- `8:30.60–8:31.48` Why do all of this?
+- `8:32.02–8:34.62` Maybe to keep your family and their memory alive,
+- `8:34.88–8:38.74` to have them to tell great stories of the mystic world beyond theirs.
+- `8:39.54–8:43.52` Whatever the reason was, the living and the dead remained close,
+- `8:44.58–8:47.58` from gathering grain to war and domination.
+- `8:48.72–8:50.44` In the fourth millennium of the human era,
+- `8:50.76–8:54.02` farmers began spreading in different directions from Southwest Asia,
+- `8:54.28–8:58.34` carrying plants, animals, technologies and new ways of life with them.
+- `8:59.14–9:01.68` Across Europe and Asia, they encountered communities
+- `9:01.68–9:05.36` who'd lived by hunting, fishing and gathering for thousands of years.
+- `9:06.03–9:09.42` Different groups met, traded materials, shared technologies
+- `9:09.42–9:12.10` and sometimes competed for the same landscapes.
+- `9:12.90–9:15.12` In some regions, hunter-gatherers and farmers
+- `9:15.12–9:17.28` lived alongside one another for centuries.
+- `9:17.84–9:21.08` In others, farming gradually became the dominant way of life.
+- `9:21.90–9:24.16` Different farming tribes established themselves,
+- `9:24.36–9:27.16` but the relationships between them were not always peaceful.
+- `9:28.04–9:30.44` We found skeletons bearing wounds from arrows,
+- `9:30.88–9:33.90` clubs and other weapons, and grim mass graves.
+- `9:33.90–9:38.18` Bodies tipped in together, some with arrowheads still lodged in the bone,
+- `9:38.52–9:42.76` some filled with men struck down from behind, others with whole families.
+- `9:43.76–9:46.34` We don't know how violent the transition to farming was
+- `9:46.34–9:48.06` or how common it really was,
+- `9:48.18–9:51.40` but violence was part of the dark matter of history.
+- `9:52.28–9:56.06` As communities grew larger and more permanent, new challenges emerged.
+- `9:56.86–10:01.00` Food had to be stored, resources managed and social tensions resolved.
+- `10:01.00–10:04.94` Villages and towns had to permanently protect themselves.
+- `10:05.78–10:09.32` It's incredible to think how many wild stories we're missing from that time.
+- `10:10.38–10:11.58` The first epic siege.
+- `10:12.72–10:15.72` One culture attacking another defenses along the perimeters.
+- `10:17.30–10:19.70` Heroic victories, devastating defeats.
+- `10:20.48–10:23.50` On a much smaller scale still, but more personal,
+- `10:23.80–10:25.78` more intense for the people who lived through it.
+- `10:26.40–10:28.32` But there was more to their lives than war.
+- `10:28.32–10:32.38` How the people at this time truly felt and what they believed in.
+- `10:32.60–10:36.18` How they argued, made peace, feasted, played with their children
+- `10:36.18–10:37.68` and mourned their lovers.
+- `10:38.36–10:39.84` Almost none of it survives.
+- `10:41.04–10:43.56` Around 8,000 years ago farming communities
+- `10:43.56–10:46.80` had spread across much of southwest Asia and into Europe.
+- `10:47.46–10:49.46` New forms of life seemed to be flourishing,
+- `10:49.82–10:52.64` but history rarely moves in a straight line.
+- `10:54.06–10:55.34` The dark matter apocalypse.
+- `10:56.36–10:59.32` Around the year 3,800 of the human era,
+- `10:59.64–11:01.88` a sudden catastrophe happened in North America.
+- `11:02.72–11:04.86` The receding glaciers of the last ice age
+- `11:04.86–11:07.76` had created one of the largest lakes in Earth's history,
+- `11:08.18–11:10.06` larger than the Caspian Sea today.
+- `11:10.80–11:13.08` It was held back by supermassive ice sheets,
+- `11:13.38–11:15.04` which formed a gigantic dam.
+- `11:15.98–11:18.04` A dam of ice in a warming world.
+- `11:18.92–11:19.38` Oh well.
+- `11:20.54–11:23.86` Surprising no one, the dam melted and suddenly failed.
+- `11:23.86–11:27.02` The whole lake suddenly drained into the ocean.
+- `11:27.70–11:29.64` Global sea levels rose by one to two meters
+- `11:29.64–11:33.84` and the great conveyor belt that carried warm water northwards slowed down.
+- `11:34.54–11:37.60` Across the North Atlantic and Europe and into the near east,
+- `11:37.92–11:41.94` the climate turned colder and drier in some regions by several degrees.
+- `11:42.96–11:45.82` Rain patterns shifted, summers grew longer and harsher
+- `11:45.82–11:49.44` and a drought lasting well over a century parched the land.
+- `11:50.56–11:51.48` This was bad.
+- `11:52.22–11:54.80` Humans had spent the last few thousand years
+- `11:54.80–11:58.08` learning to depend on predictable rainfall to grow crops
+- `11:58.08–12:00.04` and suddenly this was over.
+- `12:00.98–12:04.44` For some communities, this turned into an existential crisis.
+- `12:05.50–12:07.66` But people were resilient and adapted,
+- `12:08.04–12:10.06` finding new ways to sustain themselves.
+- `12:10.92–12:12.64` Some leaned harder on their animals,
+- `12:12.90–12:14.46` some turned to sea for food,
+- `12:14.70–12:18.00` others shifted their settlements from plains to neighboring mountains.
+- `12:18.00–12:22.36` Or they just left, looking for a completely new home.
+- `12:23.60–12:25.76` We know that during this time all over the world,
+- `12:26.12–12:28.74` migration towards rivers and lakes sped up,
+- `12:28.98–12:31.32` bringing agriculture and technology with them.
+- `12:31.96–12:34.88` Some of the most consequential journeys led into the Nile Valley
+- `12:34.88–12:36.60` where farming villages took root
+- `12:36.60–12:39.78` and slowly laid the ground for the rich civilization
+- `12:39.78–12:41.62` that would one day rise there.
+- `12:41.96–12:44.64` And in Mesopotamia, something remarkable began.
+- `12:44.64–12:49.12` Over the generations, communities started to bend the rivers to their will,
+- `12:49.54–12:50.44` digging canals,
+- `12:50.78–12:52.46` steering water onto their fields,
+- `12:52.80–12:54.28` storing the grain it produced.
+- `12:55.02–12:57.46` It was one of the great leaps in human organization
+- `12:57.46–13:01.54` and over the long run it would make them the richest people of their age,
+- `13:01.90–13:04.24` their surpluses feeding a population boom
+- `13:04.24–13:08.36` that much later would give rise to the first true city-states.
+- `13:09.44–13:12.60` It must have been such a time of drama and suffering
+- `13:12.60–13:15.26` but also hope and persistence.
+- `13:16.46–13:17.52` After a century or two,
+- `13:17.88–13:20.06` the climate stabilized and the droughts ended.
+- `13:20.66–13:23.36` Humanity found itself once again in a new position.
+- `13:24.28–13:27.16` Agricultural societies had mastered their first proper test
+- `13:27.16–13:30.78` and now they would make their next big jump forward.
+- `13:32.16–13:33.84` The end of the Dark Matter era.
+- `13:34.90–13:37.26` Around the year 5000 of the human era,
+- `13:37.72–13:40.54` 7000 years ago, the speed of progress changes
+- `13:40.54–13:42.88` and so does the pace of our story now.
+- `13:43.52–13:46.02` A steady food supply allows populations to grow,
+- `13:46.38–13:48.72` some villages expand to impressive sizes.
+- `13:49.38–13:52.74` By around 6000 years ago, in what's now Ukraine,
+- `13:53.22–13:56.12` people of Tripilia culture built true mega-settlements.
+- `13:56.64–14:00.10` Places like Talyangi, vast, concentric rings of houses
+- `14:00.10–14:03.76` home to thousands of people filing wheat, barley and peas
+- `14:03.76–14:04.90` and keeping animals.
+- `14:05.74–14:09.12` As these centers of humanity grow and become more and more common,
+- `14:09.12–14:10.84` trade between them explodes.
+- `14:11.80–14:14.60` With materials and goods, ideas are being exchanged
+- `14:14.60–14:16.50` and progress picks up pace again.
+- `14:17.14–14:18.78` Copper, the plough, the wheel.
+- `14:19.78–14:22.66` We're now traveling to Uruk in the year 6800.
+- `14:23.72–14:26.38` One of the first real cities in the history of the world.
+- `14:27.28–14:30.24` It houses tens of thousands, has monumental temples
+- `14:30.24–14:31.74` and genuine urban life.
+- `14:32.42–14:34.24` A village can live from memory.
+- `14:34.72–14:35.88` A city can't.
+- `14:36.26–14:38.28` So a new social class emerges.
+- `14:38.28–14:39.50` Administrators.
+- `14:40.40–14:42.48` They count the grain, distribute resources,
+- `14:42.90–14:45.70` collect taxes that enable the expansion of their cities.
+- `14:46.56–14:49.16` To manage all that, they invent the first accounting system.
+- `14:50.12–14:53.36` Marks on clay balls and tablets counting barley or sheep,
+- `14:53.74–14:56.10` solely transforming into actual writing.
+- `14:56.88–14:59.88` It's here that the dark matter period of history ends.
+- `15:00.40–15:02.46` With a note scratched into wet clay.
+- `15:02.96–15:04.36` The first name in history.
+- `15:05.14–15:05.46` Khushin.
+- `15:06.24–15:09.48` A signature on a tablet, recording barley for beer,
+- `15:09.96–15:11.22` handed over at a temple.
+- `15:12.58–15:13.24` It's not much.
+- `15:13.56–15:15.12` We don't know anything else about Khushin,
+- `15:15.42–15:17.54` how he was feeling when he received the beer,
+- `15:17.86–15:20.64` if he had any of it that day, or what it tasted like.
+- `15:21.26–15:24.46` What his life was like in the first city to ever grace our planet.
+- `15:25.28–15:26.56` We finally have a name,
+- `15:26.90–15:30.52` which stands for all the forgotten ones in the dark matter of history.
+- `15:30.98–15:34.06` All the lives, experiences and accomplishments,
+- `15:34.06–15:37.50` which paved the way for our civilization today.
+- `15:41.65–15:45.75` [AD] That's why the Human Era Calendar is our most cherished project every year.
+- `15:46.31–15:50.01` [AD] It starts counting not 2000, but 12,000 years ago,
+- `15:50.03–15:51.87` [AD] at the dawn of human civilization.
+- `15:52.31–15:54.39` [AD] We want to include all of humanity,
+- `15:54.75–15:58.39` [AD] and remind you that your story is part of the Human Era as well.
+- `15:58.91–16:01.99` [AD] Our 12,027 calendar just dropped.
+- `16:02.27–16:05.57` [AD] And this year, we honor the dark tales and legends
+- `16:05.57–16:09.11` [AD] that helped us make sense of the world before science.
+- `16:09.91–16:12.63` [AD] Each month takes you on a journey through forgotten worlds
+- `16:12.63–16:14.05` [AD] and human imagination.
+- `16:14.63–16:17.75` [AD] It's not just a year's worth of Kurzgesagt art for your home,
+- `16:18.03–16:21.21` [AD] it's a declaration of human expression and creativity
+- `16:21.21–16:23.89` [AD] in a time of meaningless AI slop.
+- `16:24.51–16:27.31` [AD] That's also why our calendar comes with a postcard
+- `16:27.31–16:30.73` [AD] that features one of six concept sketches from our illustrators.
+- `16:31.43–16:33.79` [AD] Pair the calendar with our Human Era Calendar art book
+- `16:33.79–16:36.71` [AD] to collect every calendar illustration we've ever made,
+- `16:37.23–16:39.97` [AD] or bundle it with our new space video art book.
+- `16:40.67–16:43.71` [AD] Both art books are gem-packed with behind-the-scenes sketches,
+- `16:44.05–16:46.79` [AD] stories and fun facts from the Kurzgesagt team.
+- `16:47.53–16:50.45` [AD] Your purchase funds our independent science channel,
+- `16:50.75–16:54.39` [AD] gives our artists and researchers the time good work requires,
+- `16:54.71–16:58.05` [AD] helps us release new free educational videos for everyone
+- `16:58.05–17:00.73` [AD] and spark curiosity for science.
+- `17:01.57–17:06.39` [AD] Treat yourself or gift the 12,027 Human Era Calendar
+- `17:06.39–17:09.57` [AD] to someone you want to inspire through the whole year.
+- `17:10.89–17:14.45` [AD] Support art about humans, by humans, for humans.
+- `17:16.03–17:20.03` If you want to listen to the beautiful soundtrack without my annoying voice,
+- `17:20.39–17:21.33` hmm, well, it's up to you.
+- `17:21.53–17:23.63` Just select the audio track interlingua down here
+- `17:23.63–17:26.21` and watch the video again as a music video.
+
+## NEP — Something Is Very Wrong Inside Neptune
+
+1923 words, 173 segments, 170 words/min while speaking, 137 words/min over full runtime.
+
+- `0:00.11–0:03.07` [AD] The new limited edition pin is out now.
+- `0:03.45–0:07.17` [AD] Don't miss out, complete your collection, and get the final pin of this year.
+- `0:07.59–0:10.39` [AD] Oh, and don't forget to order in time for the holidays.
+- `0:13.16–0:16.28` You know nothing about Neptune. No one does.
+- `0:17.02–0:22.24` Except that it's one of the scariest and most mysterious planets we know of,
+- `0:22.50–0:24.68` and that it may be much weirder than we thought.
+- `0:25.18–0:29.68` Its white bluish methane clouds may hide epic oceans of fire.
+- `0:29.68–0:34.98` So today, you'll learn something genuinely new and terrifying.
+- `0:35.92–0:41.02` As the dense cloud cover gets closer, remember that we know frighteningly little about Neptune.
+- `0:41.36–0:47.44` So this journey is well researched and educated speculation with some creative freedom.
+- `0:48.82–0:51.10` Ready? Let's circle down.
+- `0:55.19–0:57.21` Up here, it's eerily quiet.
+- `0:58.17–1:08.07` Sound needs a dense medium to travel, and the gas is so sparse that even the roar of a storm would die before it could reach you.
+- `1:08.51–1:10.75` Progressing through hydrogen helium atmosphere.
+- `1:15.40–1:17.68` There's something faint, foreign.
+- `1:19.06–1:25.48` A hiss, like a distant highway at night, modulating up and down in a slow but constant rhythm.
+- `1:26.38–1:32.38` It's the song of different layers of gas grinding past each other at wildly different speeds.
+- `1:33.66–1:35.22` Wind hits you like a bullet train.
+- `1:36.22–1:39.08` You shoot through the dark atmosphere faster than a fighter jet.
+- `1:39.98–1:43.90` Out of all planets in the solar system, Neptune's weather is the most violent.
+- `1:44.62–1:50.12` It's minus 200 degrees Celsius, and it's a monstrous, unforgiving cold.
+- `1:51.66–1:56.08` Down below, a towering cloud the size of mountain ranges,
+- `1:56.44–2:03.34` forming gassy continents crashing into each other at apocalyptic speeds, merging and ripping apart again.
+- `2:05.28–2:08.58` The supersonic winds reach over 2,000 kilometers per hour.
+- `2:09.18–2:14.22` If we could teleport one of these storms to Earth, it would just delete human civilization,
+- `2:14.88–2:18.40` rip away the ground down to the bedrock, and grind it flat.
+- `2:20.66–2:25.84` Here's the border where different gas layers are grinding against each other from different directions.
+- `2:27.54–2:32.48` Trillions of frozen methane and hydrogen sulfide particles hit you as fast as bullets
+- `2:32.48–2:36.22` and would sandblast you to shreds if you were not protected.
+- `2:37.12–2:41.44` Moving against the wind is a bad idea inside the murderous blizzards of Neptune.
+- `2:43.75–2:47.49` Hundreds of kilometers deeper, the atmosphere gets denser and denser.
+- `2:47.49–2:51.23` The sound grows quickly, swelling into a low, deafening roar.
+- `2:52.03–2:57.31` The war cry of the most brutal weather in the solar system, the full fury of the super storms.
+- `2:59.48–3:01.84` And then, the sky explodes.
+- `3:05.26–3:06.42` Let's slow down time.
+- `3:07.52–3:11.26` A second bolt rips through the sky, blue and white at its core,
+- `3:11.64–3:14.70` illuminating the architecture of the epic cloud canyons.
+- `3:15.44–3:19.78` It stretches for hundreds of kilometers, a pulsing explosion of pressure,
+- `3:19.78–3:25.54` throbbing as its enormous energy unloads, violently blasting a tunnel through the clouds.
+- `3:26.76–3:31.14` Hundreds of kilometers above, the sudden discharge leaves a ghost of electric tension
+- `3:31.14–3:34.00` lighting up the thin atmosphere for a millisecond.
+- `3:34.40–3:40.04` A gigantic faint blue-violet bloom, like an upside-down forest of raw energy,
+- `3:40.46–3:42.94` dancing silently over the dark sky.
+- `3:45.04–3:47.90` At this depth, in the dense, high-pressure atmosphere,
+- `3:47.90–3:51.44` sound travels almost three times faster than on Earth.
+- `3:52.04–3:53.00` And it sounds wrong.
+- `3:53.84–3:57.32` Alien, metallic and almost light-breaking glass.
+- `3:58.22–3:58.44` Listen.
+- `4:02.76–4:07.38` It doesn't rumble like you're used to on Earth, since there's nothing to reflect the sound.
+- `4:07.82–4:13.50` But the sheer length of the bolt makes the noise hit you for a much longer, sustained amount of time.
+- `4:13.50–4:20.30` And then it sort of smears out in a smooth, seamless roll that slowly subsides.
+- `4:23.12–4:28.00` We're entering the territory of cutting-edge science and genuinely new ideas.
+- `4:28.88–4:31.36` Nobody knows what lies beyond this point.
+- `4:31.82–4:35.44` No spacecraft or telescope has ever peered this far.
+- `4:36.46–4:40.04` Two very different scientific versions of Neptune are possible now.
+- `4:40.68–4:42.18` Let's explore the first one.
+- `4:42.84–4:45.14` The Journey to the Black Ice Core
+- `4:46.52–4:47.52` Wait a second.
+- `4:48.00–4:51.90` [AD] Our detectors just picked up an anomaly in Sector 184JF.
+- `4:52.32–4:53.48` [AD] A new dwarf planet?
+- `4:54.28–4:55.12` [AD] Beyond Pluto?
+- `4:55.96–4:57.48` [AD] Quick. We need more intel.
+- `4:58.06–5:01.50` [AD] Luckily, our fellow space nerds at Ground News have us covered.
+- `5:02.00–5:05.20` [AD] Their app and website bring together news coverage from around the world,
+- `5:05.32–5:09.92` [AD] and they've already gathered over 300 reports about this possible new dwarf planet.
+- `5:09.92–5:12.52` [AD] Look how differently they all tell the story.
+- `5:13.08–5:16.86` [AD] One headline describes a mysterious object lurking beyond Pluto.
+- `5:17.48–5:22.22` [AD] Another focuses on the scientists behind the discovery, astrophysicists at Harvard.
+- `5:22.84–5:26.86` [AD] Others point out that this thing has been hiding in telescope images for years.
+- `5:27.72–5:30.28` [AD] Ground News' summary helps us piece it all together.
+- `5:30.84–5:35.70` [AD] And funnily enough, Neptune's gravity may have helped shape this new object's orbit.
+- `5:36.24–5:38.92` [AD] We spend countless hours researching our videos,
+- `5:38.92–5:43.62` [AD] and we know that understanding a story means looking at it from different angles.
+- `5:44.10–5:47.28` [AD] That's one reason we've partnered with Ground News since 2023,
+- `5:47.52–5:49.80` [AD] and why we think you'll find it useful too.
+- `5:50.42–5:55.44` [AD] Our link below gives you 40% off the Ground News Unlimited Access Vantage plan.
+- `5:55.84–6:00.26` [AD] That's only about $5 a month, and you'll be supporting our channel at the same time.
+- `6:00.76–6:05.30` [AD] Just scan the QR code, or visit ground.news.nutshell.
+- `6:05.30–6:09.92` But now, back to Bob and Neptune's Black Ice Core.
+- `6:11.20–6:13.50` This is the Neptune we thought we knew.
+- `6:13.86–6:19.84` The ice giant, a planet made of gas, and the weird things that happen to it when you compress it hard enough.
+- `6:21.00–6:25.96` Almost 5,000 kilometers below the cloud tops, the pressure is above 200 times higher
+- `6:25.96–6:31.74` than at the bottom of the Mariana Trench, and temperatures reach up to 2,500 degrees Celsius.
+- `6:31.74–6:34.96` The hydrogen down here is super critical.
+- `6:35.80–6:43.28` This means the hydrogen is so hot and under so much pressure that it's neither gas or liquid, but both at once.
+- `6:44.08–6:48.26` Hundreds of times denser than air, but only about one tenth as dense as water.
+- `6:49.00–6:52.20` It's thin enough for things to move through its gentle currents.
+- `6:53.50–6:55.46` And it's changing in real time.
+- `6:56.44–7:02.42` Droplets of water are condensing within it and rain down into the depths in slow motion, like through oil.
+- `7:03.24–7:04.64` An eerily beautiful scene.
+- `7:05.46–7:10.58` There's a layer of supercritical red hydrogen meeting a water-rich ocean glowing orange.
+- `7:13.19–7:16.35` A huge, convective column drags you downwards.
+- `7:18.03–7:24.19` You're now almost 10,000 kilometers deep, and the ever-present glow turns into a whitish yellow.
+- `7:24.19–7:28.95` Despite the pressure of hundreds of thousands of atmospheres and extreme temperatures,
+- `7:29.49–7:32.81` the ocean is still liquid, but in a weird way.
+- `7:33.43–7:37.43` The water molecules break apart to oxygen and hydrogen ions.
+- `7:37.99–7:40.59` No living thing can survive at these temperatures.
+- `7:42.83–7:46.71` You are all alone in this gigantic yellow ocean.
+- `7:49.18–7:51.12` The ionic water gets hotter and hotter.
+- `7:51.12–7:56.36` The entire ocean keeps churning and mixing like a planetary-sized boiling pot.
+- `7:57.24–8:01.76` Here is the birthplace of one of the weirdest substances our universe can produce.
+- `8:02.66–8:03.10` Black ice.
+- `8:04.42–8:07.44` Or as we nerds call it, superionic ice.
+- `8:09.24–8:13.84` Under the pressure of a million atmospheres forged by temperatures of thousands of degrees,
+- `8:14.36–8:16.18` water degenerates even further.
+- `8:16.18–8:22.58` The oxygen atoms are squeezed together and form a repeating geometric structure, a crystal.
+- `8:23.50–8:28.88` Because the oxygen atoms have a negative charge, they're really unhappy and would repel each other.
+- `8:29.18–8:34.22` But they're glued together by the hydrogen atoms that are flowing freely and chaotically through the crystal,
+- `8:34.64–8:38.02` making the crystal conduct electricity like a metal.
+- `8:39.04–8:45.40` Black ice is neither black nor ice, but hot as magma and shining bright like the inside of a furnace.
+- `8:45.40–8:47.82` But still surprisingly malleable.
+- `8:48.82–8:54.82` Like deep glacier ice or Earth's mantle, over millions of years it churns and moves.
+- `8:55.80–8:59.96` This crystal layer may be the source of one of the biggest mysteries of Neptune.
+- `9:00.68–9:09.42` It's extremely weird magnetic field that's tilted, lopsided, multipolar and seemingly makes no sense at all.
+- `9:09.42–9:15.24` On Earth, our magnetic field is generated by liquid metal moving deep inside the planet.
+- `9:15.90–9:19.50` But the gigantic mass of black ice may not be malleable enough.
+- `9:20.28–9:26.64` We're oversimplifying here, but basically the idea is that Neptune's magnetism is produced by the movement of the ions
+- `9:26.64–9:32.40` as they churn in the liquid ocean around the ice, which creates the magnetic chaos we're observing.
+- `9:36.20–9:39.76` The deeper you go now, the more physics gets wacky and weird.
+- `9:39.76–9:42.90` Maybe deep below the ice sits a rocky core.
+- `9:43.40–9:48.06` Maybe the bulk of Neptune is entirely made of black ice. We can only speculate.
+- `9:49.84–9:51.58` Or maybe none of this is true.
+- `9:52.08–9:56.18` We know so little about this mysterious planet that it may be radically different.
+- `9:57.00–10:00.76` In recent years, a super exciting new idea has been proposed.
+- `10:01.88–10:06.22` What if there is basically no water inside Neptune at all?
+- `10:07.18–10:08.66` The lava ocean world.
+- `10:08.66–10:11.90` Let's explore the second version of Neptune.
+- `10:12.46–10:16.36` Not an ice giant. Something else we haven't got a name for yet.
+- `10:17.64–10:22.34` Back 5,000 kilometers below the clouds, there's the gentle red hydrogen layer.
+- `10:22.60–10:27.56` But no water is raining down. Instead, it all fades into a dusty haze.
+- `10:29.16–10:32.94` You dive down and then suddenly you see it.
+- `10:32.94–10:38.22` Microscopic rain made out of dissolved rocks, silicon and magnesium vapor
+- `10:38.22–10:41.22` carried upwards and sinking back down again.
+- `10:42.74–10:48.18` This boundary, this mixing layer, is only about 120 kilometers top to bottom,
+- `10:48.34–10:53.54` but it plays a critical role. It's a barrier against the abyss below.
+- `10:54.66–10:59.70` In the distance, you can now make out the faint shine of something resembling an actual ground.
+- `10:59.70–11:03.28` The magma ocean that's enveloping the entire planet.
+- `11:03.72–11:09.10` A thin layer of vaporized rock and dust floating up from the denser ocean below passes by.
+- `11:10.48–11:15.36` And then you hit the ocean. But it's nothing like the magma we know and love from Earth.
+- `11:16.54–11:20.24` Hydrogen, metals and rock are all super critical at this point.
+- `11:20.66–11:24.94` Neither solid, fluid or gas. And now they unify.
+- `11:24.94–11:27.80` Rock, metal and gas.
+- `11:28.34–11:31.82` Substances that refuse to mix under any other conditions merge
+- `11:31.82–11:36.16` and turn into an indistinguishable mix like ink in water.
+- `11:36.90–11:39.76` A new type of matter. Super critical magma.
+- `11:40.14–11:43.46` A dense fluid almost as hot as the surface of stars.
+- `11:44.38–11:50.12` And there's an endless ocean of it. Many times the size of Earth extending all the way down,
+- `11:50.34–11:52.66` filling the largest part of Neptune's volume.
+- `11:52.66–11:58.12` There are no more layers and no distinct core, no shore or bottom.
+- `11:59.20–12:01.98` This is it. A gigantic molten body.
+- `12:03.32–12:07.80` Something completely new humanity has learned about for the first time.
+- `12:08.52–12:12.48` Or maybe this is not true. We don't know.
+- `12:13.52–12:18.92` As you travel back up, you marvel how it's possible that we know so little about our tiny neighborhood.
+- `12:18.92–12:22.76` It's stunning that we're still learning so many new things.
+- `12:23.60–12:26.72` We really are at the very beginning of our journey.
+- `12:27.66–12:32.58` What a beautiful gift to have so many secrets left to uncover.
+- `12:36.55–12:40.53` [AD] Our latest limited edition pin is here, completing the Cosmic Time Collection.
+- `12:41.43–12:45.61` [AD] Our entire home galaxy contains roughly 300 billion stars,
+- `12:45.95–12:48.39` [AD] but only three new stars are born each year.
+- `12:48.87–12:51.91` [AD] We're at the beginning of the end of the universe as we know it,
+- `12:51.91–12:55.41` [AD] and the formation of new stars will continue to slow down.
+- `12:55.89–12:58.63` [AD] Even in the unfathomable vastness of the universe,
+- `12:59.37–13:02.99` [AD] stars are still finite and their time is coming to an end.
+- `13:03.73–13:08.95` [AD] The celestial triplet pins honor the new stars we welcomed to the Milky Way this year.
+- `13:09.63–13:14.33` [AD] Keep all the pins to yourself and hold the stars of 12,026 dear.
+- `13:14.71–13:17.63` [AD] Or share them with two stellar people in your life.
+- `13:18.23–13:23.71` [AD] Only 10,000 celestial triplets pins exist, and each one is individually numbered.
+- `13:24.41–13:27.75` [AD] Add it to your collection or start a new one while supplies last.
+- `13:28.67–13:32.57` [AD] Get your special piece of the cosmos and support us with your purchase.
+- `13:33.59–13:37.05` [AD] Scan the code or click the link and head over to our shop now.
+- `13:45.25–13:48.79` If you want to listen to the beautiful soundtrack without my annoying voice,
+- `13:49.25–13:50.11` hmm, well, it's up to you.
+- `13:50.11–13:55.03` Just select the audio track Interlingua down here and watch the video again as a music video.
+
+## DIE — Dying Is Complicated
+
+2133 words, 134 segments, 173 words/min while speaking, 152 words/min over full runtime.
+
+- `0:00.00–0:05.00` [AD] Our newest merch shop is here, and this time it's all about improving your sleep.
+- `0:05.82–0:10.82` [AD] Head over to the Kotzkazakh shop, and now, snuggle up. The video is starting.
+- `0:12.16–0:14.84` Your heart beats one last time.
+- `0:15.80–0:16.32` Jerks a bit.
+- `0:17.10–0:19.22` And then, nothing.
+- `0:20.46–0:24.90` Your blood goes from roughly 5 kilometers an hour to a full stop.
+- `0:25.52–0:27.86` For a split second, nothing changes.
+- `0:27.86–0:32.70` Your body is still buzzing with activity. You're awake and alert.
+- `0:33.66–0:36.48` Your lungs are still filling up, and your chest is rising.
+- `0:37.16–0:41.12` But it will only take seconds for the cascade of death to begin.
+- `0:42.34–0:43.42` What does this actually mean?
+- `0:44.68–0:48.90` Death is not a switch, not a single moment, no sudden transition.
+- `0:49.82–0:54.74` You're a complex, self-organizing society of 30 trillion individual cells.
+- `0:54.74–1:02.86` Death is a complex sequence of irreversible events that slowly make you merge with the grander universe again.
+- `1:03.82–1:09.40` Let's die together and witness what exactly happens to your body as you shut down.
+- `1:10.40–1:12.44` What does it actually mean to die?
+- `1:13.70–1:16.68` In a sense, death is all about a lack of oxygen.
+- `1:17.00–1:22.22` A chemical knife that animal cells use to split sugar molecules to gain the currency of life.
+- `1:22.22–1:24.84` Chemical energy, bound in ATP.
+- `1:25.98–1:30.10` Your cells each combine millions of sugar and oxygen molecules each second.
+- `1:30.56–1:38.46` So your body is built around constantly pulling oxygen from the air, loading it into your blood, and distributing it to every cell of your body.
+- `1:39.06–1:46.76` This process is so crucial that over 80% of your cells are exclusively devoted to carrying oxygen in an iron cage.
+- `1:47.36–1:48.52` Your red blood cells.
+- `1:48.52–1:54.68` And this is why the death cascade usually begins with your brain, heart, or lungs.
+- `1:55.50–1:58.00` If your lungs fail, oxygen can't be harvested.
+- `1:58.62–2:01.32` If your heart fails, it can't be distributed.
+- `2:02.12–2:05.78` And if your brain fails, neither can continue working.
+- `2:06.80–2:11.12` Wherever death starts, your brain is usually the first part of your body that dies.
+- `2:11.78–2:17.38` It's your most oxygen and energy-hungry organ, running quadrillions of operations each second.
+- `2:17.38–2:25.14` Less than 30 seconds after your heart stops, the electrical communication between the different parts of your brain begins to fade.
+- `2:25.80–2:28.64` You think your last conscious thought and faint.
+- `2:29.60–2:33.78` That's it. Silence. Just you and a question.
+- `2:34.58–2:37.58` [AD] Did I make the most of my life? Did I make a difference?
+- `2:38.36–2:42.92` [AD] In our story, you did. Your work made this world a tiny bit better.
+- `2:42.92–2:46.98` [AD] You loved it. And 80,000 hours can help you get there.
+- `2:47.76–2:52.08` [AD] They're a non-profit that helps people find fulfilling careers that also do a lot of good.
+- `2:52.64–2:58.86` [AD] Like us, they care a lot about making sure their work is based on the best available evidence and consultation with experts.
+- `2:59.36–3:04.30` [AD] And all their advice is completely free. No hidden costs or fees down the line.
+- `3:04.86–3:10.36` [AD] AI is making headlines every day, and many people are worried about how new technologies might affect their careers.
+- `3:10.36–3:16.38` [AD] 80,000 hours has actually been researching and writing about these kinds of questions for over a decade.
+- `3:17.12–3:24.28` [AD] Their website is packed with in-depth articles exploring how real the risks of AIR, how seriously we should take them,
+- `3:24.44–3:27.52` [AD] and what you can do to help things turn out for the better.
+- `3:28.02–3:33.68` [AD] Your career might be your biggest opportunity to leave this world a better place than you found it.
+- `3:33.68–3:44.88` [AD] To make the most of it, sign up for their newsletter and get a free copy of their in-depth career guide sent straight to your inbox at 80,000hours.org in a nutshell.
+- `3:45.46–3:47.88` [AD] And now, back to your dying brain.
+- `3:49.52–3:55.74` Neurons are biological electrical wires with almost no sugar storage and especially vulnerable to a lack of energy.
+- `3:56.28–4:02.18` Like all cells, they're bags of molecules and water separated by a delicate membrane from their surroundings.
+- `4:02.18–4:15.58` This membrane is an extremely active, high-tech molecular machine, constantly monitoring and guiding millions of molecules inside and outside, maintaining a fragile balance which needs loads of energy.
+- `4:16.30–4:20.40` As soon as a neuron gets low on energy, it starts shutting down non-essential processes.
+- `4:21.30–4:26.24` But as its reserves run out, the membrane stops working and the outside invades.
+- `4:26.24–4:32.34` Water and salt ions begin to diffuse in, causing the cell to swell. This is bad.
+- `4:33.52–4:41.40` Neurons' membranes actively balance out different ions to maintain a potential of literal electricity that they use to send and receive orders.
+- `4:42.08–4:47.00` When too many ions rush in, the electrical balance collapses, the neuron goes dark.
+- `4:47.58–4:55.18` As the membrane fails, the neuron spills ions onto its neighbors, causing their electricity to fail, and they go dark too.
+- `4:55.18–5:03.46` But it gets even worse. The dysfunctional membrane starts absorbing massive amounts of the most dangerous ion of all, calcium.
+- `5:04.38–5:07.38` Useful in small doses, it now turns into a killer.
+- `5:08.12–5:14.34` Inside the neuron, it activates enzymes that break down vital cellular structures, damaging it beyond repair.
+- `5:15.06–5:20.30` The failing cell goes into panic mode and vomits neurotransmitters onto its neighbors.
+- `5:20.30–5:29.30` They have a double effect. They scream at other neurons to get more excited, forcing them into electrical overdrive, speeding up their eventual collapse.
+- `5:30.06–5:32.34` And they order them to take up even more calcium.
+- `5:33.06–5:37.08` Normally, this is part of their regular signaling, but now it only makes things worse.
+- `5:37.82–5:45.46` A deadly chain reaction is unleashed. Dying neurons destabilize their neighbors, spreading electrical failure and death.
+- `5:46.18–5:51.98` A slow tsunami of death is spreading through your brain at the speed of a few millimeters per minute.
+- `5:53.06–5:56.72` Are you experiencing anything in this phase? Maybe.
+- `5:57.48–6:04.70` There are reports of near-death experiences, and your brain is certainly flooded with chemicals that create a final surge of desperate activity.
+- `6:04.70–6:16.82` But it's hard to tell because in this moment, your memories, dreams and identity are erased from the universe, as the structure that made you you is starting to turn into a gooey liquid mush.
+- `6:17.60–6:25.60` Will you go on to exist in some other way? Well, maybe. The truth is, nobody knows anything for sure.
+- `6:26.38–6:34.58` In less than 20 minutes, your brain is irreversibly lost. No more signals and orders arrive anywhere else in the body.
+- `6:35.22–6:39.76` Now, each organ and tissue is left on its own, without central coordination.
+- `6:40.64–6:51.06` Many societies and legal systems treat this as your death. At this point, you can still save a few lives if you're an organ donor, but the rest of your body is on a tight timer.
+- `6:51.88–6:54.16` The death cascade continues on.
+- `6:54.98–6:57.42` The end of your heavy machinery.
+- `6:58.60–7:07.84` The blackout spreads to your heavy industry. Organs that perform continuous, demanding work like your liver, kidneys and your stopped heart go into survival mode.
+- `7:08.46–7:13.68` They have one key advantage over the brain, large reserves of sugar and an emergency generator.
+- `7:13.68–7:24.38` The chemistry is complicated, but in a nutshell, they can get energy from sugar without oxygen. Though way less efficient, it buys them up to an hour of precious time.
+- `7:25.18–7:41.02` As your organs cells switch from regular breathing to the emergency generator, some of their genes ramp up their activity, activating machinery to respond to stress and repair damage to survive as long as they can, but for many of your cells, the stress becomes too great.
+- `7:41.02–7:46.20` They use the emergency system to destroy themselves in a quiet, orderly way.
+- `7:46.78–7:51.06` For the cells still trying to hold on, the emergency energy comes at a huge cost.
+- `7:51.72–7:58.12` Without oxygen, sugar is broken down in completely and turns into lactic acid that degenerates their insides.
+- `7:58.98–8:04.98` Eventually, either their energy reserves run out or too much acid accumulates and their internal machinery breaks.
+- `8:04.98–8:15.60` Some are tiny sacks of digestive enzymes that dissolve anything organic. As these sacks break open, the cells dissolve in a corrosive mix of acids and rogue enzymes.
+- `8:16.52–8:25.76` Their membranes break down, the cells swell up with water and burst, showering their neighbors with the same deadly mix of chemicals that killed them from the inside.
+- `8:26.60–8:29.90` At the same time, the severe energy depletion has reached your muscles.
+- `8:30.70–8:37.72` Paradoxically, they can't relax anymore. The fibers within them need energy to let each other go and now they lock up.
+- `8:38.22–8:44.80` Starting in your eyelids, jaw and neck, a wave of stiffening works its way through your body, turning meat to stone.
+- `8:45.36–8:50.08` Even the tiny muscles around your hair follicles lock up, giving you your final goosebumps.
+- `8:50.72–8:55.98` Your most important muscle, your heart, is forced to slowly contract one final time.
+- `8:55.98–9:05.50` A sad echo of your heartbeat as your blood turns deeply acidic, which leads us to the third and creepiest act of this drama.
+- `9:06.76–9:20.36` Your Necrobiome emerges. Your body, mostly your gut, hosts roughly 30 trillion bacteria, friendly symbionts that break down fibers, produce vitamins, or keep hostile bacteria in check.
+- `9:20.36–9:29.24` But they're not actually your friends. All these microbes are strictly confined behind the gut lining, held off by a physical wall and immune cells.
+- `9:29.72–9:36.70` But an hour after your heart stops, this border is crumbling. Your body is carbs, fats, and proteins. Food.
+- `9:37.40–9:45.62` First millions, then billions break out of your intestines through the apocalyptic highways of your lymphatic system and acid-filled blood vessels.
+- `9:45.62–9:52.76` Your microbiome turns into your Necrobiome. But hold on, there's still resistance within your body.
+- `9:53.40–9:56.76` The last remnants of your immune system are desperately fighting back.
+- `9:57.44–10:04.40` Built to thrive in the most extreme oxygen-staffed regions of your body, your immune cells survive long after you've stopped breathing.
+- `10:05.14–10:10.18` They don't need a complicated organ structure or orders to work even when the body is dying around them.
+- `10:10.18–10:13.88` So, in a final attempt to save you, they fight.
+- `10:14.84–10:21.52` Without blood flowing, their communication with each other is lost, their once-mighty army is scattered across your giant body.
+- `10:22.26–10:29.12` Soldiers call for backup and for help, but their signals don't travel. And so, they fight a lonely last stand.
+- `10:30.16–10:37.08` Micro battles, imperceptible even just a millimeter away. Until their exhausted little bodies can't go on anymore.
+- `10:37.08–10:41.70` After 24 hours, your last immune cell finally dies.
+- `10:42.72–10:50.08` There's also no happy ending for most of your thriving Necrobiome. For most of these bacteria, the outside's oxygen is toxic.
+- `10:50.74–10:55.20` By dissolving your body, they're working towards their own end without knowing it.
+- `10:56.16–10:56.94` The Death Paradox
+- `10:57.68–11:03.36` But even in this barren landscape of your blood and organs, a few final holdouts remain.
+- `11:04.08–11:05.56` Microscopic glimpses of life
+- `11:05.56–11:13.04` Your red blood cells have shriveled up like sickly purple raisins, but the most sturdy ones survive up to a day or two.
+- `11:13.62–11:17.58` And like puddles in a drying lake, pockets of cells here and there are still alive.
+- `11:18.44–11:23.72` In the outer suburbs, your skin and some connective tissues never needed much energy in the first place.
+- `11:24.38–11:31.42` Your genes were built over billions of years of evolution to keep you alive, and the news of your death has not reached all of them yet.
+- `11:31.42–11:37.38` Many cells are still translating your DNA into the building blocks of your past life.
+- `11:38.28–11:48.46` Long after your death, gene activity in your blood and organs rises and falls in coordinated patterns, frantically trying to activate stress responses and repair you.
+- `11:49.02–11:51.42` Some of those genes will remain active for days.
+- `11:52.24–11:57.58` And finally, deep within your muscles and bone marrow, stem cells trigger a survival program,
+- `11:57.58–12:05.68` slowing down their metabolism and entering a sort of deep sleep, just for the tiniest chance that there'll be a time to rebuild your body.
+- `12:06.50–12:10.74` It will take weeks for the last of these survivors of a fallen planet to die.
+- `12:12.90–12:15.84` At this point, all of you is completely dead.
+- `12:16.54–12:17.72` But when did you die?
+- `12:18.48–12:23.72` When your heart stopped, your brain died, your final defenses collapsed.
+- `12:24.66–12:30.00` We can measure when organs fail, when neurons fall silent, when the body stops.
+- `12:30.52–12:39.10` But life is more than the sum of its parts, and so the death of you, the exact moment you disappear, remains a mystery.
+- `12:42.29–12:49.33` [AD] We know a topic like this might cost you a good night's sleep, but we want to make it up to you with our new sleep collection.
+- `12:49.83–12:53.93` [AD] It's not only science-inspired, but also extremely cozy.
+- `12:54.67–13:00.61` [AD] Get comfy and relax while we guide you towards better sleep with our new sleep guide.
+- `13:01.19–13:06.17` [AD] It's packed with science hacks and facts of how to improve the time your body needs for rest.
+- `13:06.83–13:12.31` [AD] The tracking and reflection pages help you to find a sleep routine that fits your personal needs best.
+- `13:13.03–13:18.91` [AD] Taking sleep seriously may be one of the most powerful ways you can improve your health and quality of life.
+- `13:18.91–13:25.07` [AD] To look the part, slip into your new Kutzark jammies and put on a sleep mask soft as a cloud.
+- `13:25.77–13:29.01` [AD] Complete the set with fluffy slippers, and you're ready to go.
+- `13:29.53–13:34.95` [AD] To bet, every purchase supports our channel and lets us make videos for free for everyone.
+- `13:35.83–13:36.91` [AD] Thank you, and...
+- `13:45.29–13:48.71` Do you want to listen to the beautiful soundtrack without my annoying voice?
+- `13:49.23–13:50.07` Hmm, well, it's up to you.
+- `13:50.27–13:54.99` Just select the audio track interlingua down here and watch the video again as a music video.
