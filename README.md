@@ -12,7 +12,9 @@ Everything needed to make new videos in this style.
 
 ## Make a new video
 
-Give the AI this repo, your script and your audio, then say:
+Open this repo with the AI and send your script, your audio or just a topic. `CLAUDE.md` and `GEMINI.md` tell it what to do.
+
+If the AI does not start by itself, say:
 
 > Read README.md, kurzgesagt_style/SKILL.md and kurzgesagt_style/engine/README.md. Make a new video about [topic], [duration]. My script and audio are attached.
 
