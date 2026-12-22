@@ -1,0 +1,6 @@
+// page shell used by the renderer and the still tool
+const fs=require('fs'),path=require('path'),ROOT=path.join(__dirname,'..');
+const FILES=['core/kit.js','core/registry.js','rigs/limbs.js','rigs/cast.js','rigs/heads.js','rigs/body.js',...['sets','fx','templates','scenes'].flatMap(d=>fs.readdirSync(path.join(ROOT,d)).filter(f=>f.endsWith('.js')&&f!='index.html.js').sort().map(f=>d+'/'+f)),'compositor/timeline.js'];
+const FONTS=[['Montserrat','montserrat',700],['Figtree','figtree',600],['Share Tech Mono','share-tech-mono',400],['Federo','federo',400]];
+const F=(p,n)=>`data:font/woff2;base64,${fs.readFileSync(path.join(ROOT,`node_modules/@fontsource/${p}/files/${p}-latin-${n}-normal.woff2`)).toString('base64')}`;
+module.exports={FONTS,html:()=>`<style>${FONTS.map(([f,p,w])=>`@font-face{font-family:'${f}';font-weight:${w};src:url(${F(p,w)})}`).join('')}body{margin:0;background:#000}svg{display:block}</style><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg><script>const TIMING=${fs.readFileSync(path.join(ROOT,'timing.json'))},WORDS=${fs.readFileSync(path.join(ROOT,'words.json'))},COAST=${fs.readFileSync(path.join(ROOT,'geo/coast.json'))};\n${FILES.map(f=>`/* ${f} */\n`+fs.readFileSync(path.join(ROOT,f),'utf8')).join('\n')}</script>`};

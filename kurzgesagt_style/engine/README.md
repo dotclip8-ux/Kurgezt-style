@@ -8,6 +8,9 @@ This is the newest and best code of the skill. Prefer it over the small kit in S
 npm i playwright @fontsource/montserrat @fontsource/figtree @fontsource/share-tech-mono @fontsource/federo d3-geo d3-array && npx playwright install chromium
 pip install kokoro-onnx soundfile numpy faster-whisper        # voice model files go to tts/ (kokoro-v1.0.onnx, voices-v1.0.bin)
 python audio/voice.py && python audio/words.py                # 1. voice first -> timing.json, words.json
+# your own recording instead of voice.py (no voice model needed), then run words.py:
+#   python audio/own_voice.py s01.wav s02.wav ...            one file per scene
+#   python audio/own_voice.py narration.mp3 0 12.5 20.1      one long file + the second where each scene starts
 bash compositor/check.sh   # syntax and double names, run before every render
 node compositor/still.js s01@1.0 film@4.2                     # 2. build scenes/, check stills
 node compositor/render.js 4 && python audio/mix.py            # 3. all frames, then sound (needs audio/score.py)

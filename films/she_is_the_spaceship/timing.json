@@ -1,0 +1,161 @@
+{
+ "total": 59.626,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "vo": 1.3,
+   "dur": 3.3895,
+   "t1": 5.1395,
+   "lines": [
+    [
+     1.3,
+     "Tonight, one woman leaves Earth."
+    ],
+    [
+     3.459,
+     "She thinks she is alone."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 5.1395,
+   "vo": 5.4895,
+   "dur": 7.706417,
+   "t1": 13.5959,
+   "lines": [
+    [
+     5.489,
+     "She is not."
+    ],
+    [
+     6.678,
+     "Thirty-eight trillion passengers are coming along."
+    ],
+    [
+     9.585,
+     "Bacteria. On her skin, in her mouth, and most of all, in her gut."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 13.5959,
+   "vo": 13.8959,
+   "dur": 5.427792,
+   "t1": 20.1237,
+   "lines": [
+    [
+     13.896,
+     "To them, she is the spaceship."
+    ],
+    [
+     15.883,
+     "Every meal is a delivery."
+    ],
+    [
+     17.704,
+     "Every heartbeat is the engine."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 20.1237,
+   "vo": 20.4737,
+   "dur": 7.008375,
+   "t1": 27.9321,
+   "lines": [
+    [
+     20.474,
+     "In orbit, the ship begins to change."
+    ],
+    [
+     22.93,
+     "Her blood drifts up into her head."
+    ],
+    [
+     25.093,
+     "Her bones can lose one percent every month."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 27.9321,
+   "vo": 28.2821,
+   "dur": 5.32,
+   "t1": 34.2021,
+   "lines": [
+    [
+     28.282,
+     "Even her guards get tired."
+    ],
+    [
+     30.151,
+     "And old viruses, asleep for years, can open their eyes."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 34.2021,
+   "vo": 34.5021,
+   "dur": 3.7265,
+   "t1": 38.8286,
+   "lines": [
+    [
+     34.502,
+     "So she trains. Two hours, every day."
+    ],
+    [
+     37.179,
+     "And the ship holds."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 38.8286,
+   "vo": 39.3286,
+   "dur": 8.447542,
+   "t1": 48.4761,
+   "lines": [
+    [
+     39.329,
+     "Outside, there is no air. Only cold, and radiation."
+    ],
+    [
+     42.954,
+     "Yet scientists once left bacteria out here, for three years."
+    ],
+    [
+     46.735,
+     "Some of them lived."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 48.4761,
+   "vo": 49.0761,
+   "dur": 5.549792,
+   "t1": 59.6259,
+   "lines": [
+    [
+     49.076,
+     "Wherever we go, they come too."
+    ],
+    [
+     51.126,
+     "We think we are the explorers."
+    ],
+    [
+     53.162,
+     "Maybe we are just the ride."
+    ]
+   ]
+  }
+ ]
+}

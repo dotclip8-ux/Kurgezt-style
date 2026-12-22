@@ -1,0 +1,145 @@
+{
+ "total": 62.154,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "vo": 1.6,
+   "dur": 4.630625,
+   "t1": 7.1306,
+   "lines": [
+    [
+     1.6,
+     "A baker in Pompeii puts his bread into the oven."
+    ],
+    [
+     4.89,
+     "He will never take it out."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 7.1306,
+   "vo": 7.4806,
+   "dur": 7.142458,
+   "t1": 15.1731,
+   "lines": [
+    [
+     7.481,
+     "It is a normal day. Twelve thousand people shop, argue, and eat lunch."
+    ],
+    [
+     12.215,
+     "The mountain above them is just a mountain."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 15.1731,
+   "vo": 15.5231,
+   "dur": 6.845917,
+   "t1": 22.869,
+   "lines": [
+    [
+     15.523,
+     "Around one o'clock, it opens."
+    ],
+    [
+     17.62,
+     "Ash and rock shoot thirty kilometers up. Three times higher than a passenger jet."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 22.869,
+   "vo": 23.119,
+   "dur": 3.35625,
+   "t1": 26.9252,
+   "lines": [
+    [
+     23.119,
+     "The wind carries the cloud southeast. Right over the city."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 26.9252,
+   "vo": 27.2752,
+   "dur": 7.769417,
+   "t1": 35.4947,
+   "lines": [
+    [
+     27.275,
+     "And then, it rains stones. Each one is light as popcorn. But they do not stop."
+    ],
+    [
+     32.446,
+     "By midnight, they are as deep as a child is tall."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 35.4947,
+   "vo": 35.7447,
+   "dur": 3.947542,
+   "t1": 40.3922,
+   "lines": [
+    [
+     35.745,
+     "Roofs begin to break. Most people run."
+    ],
+    [
+     38.41,
+     "Some decide to wait."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 40.3922,
+   "vo": 40.8922,
+   "dur": 5.272292,
+   "t1": 48.5645,
+   "lines": [
+    [
+     40.892,
+     "At sunrise, a wave of burning ash rolls down the mountain."
+    ],
+    [
+     44.639,
+     "Faster than anyone can run."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 48.5645,
+   "vo": 49.1645,
+   "dur": 9.989333,
+   "t1": 62.1538,
+   "lines": [
+    [
+     49.165,
+     "Almost eighteen hundred years later, someone opens the oven."
+    ],
+    [
+     52.908,
+     "Eighty-one loaves, black as coal."
+    ],
+    [
+     55.144,
+     "We don't know the baker's name."
+    ],
+    [
+     56.938,
+     "We only know that lunch was never served."
+    ]
+   ]
+  }
+ ]
+}

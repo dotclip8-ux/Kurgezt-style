@@ -1,0 +1,4 @@
+
+S.sheet=t=>bg([[0,'#F6E3C4'],[1,'#E9CBA6']])+Object.keys(CAST).slice(0,4).map((n,j)=>['front','tq','profile','rear'].map((v,i)=>fig(n,{x:150+i*225+(j%2)*960,y:500+Math.floor(j/2)*530,S:104,view:v})).join('')).join('');
+S.sheet2=t=>bg([[0,'#F6E3C4'],[1,'#E9CBA6']])+['youth','wife','digger'].map((n,j)=>['front','tq','profile','rear'].map((v,i)=>fig(n,{x:120+i*200+(j%2)*860,y:500+Math.floor(j/2)*530,S:104,view:v})).join('')).join('')+[0,1,2,3,4,5].map(i=>fig('youth',{x:980+i*160,y:1040,S:80,view:'profile',...gait(i*.115,{T:.6,st:.62,run:1,leg:1.55})})).join('');
+S.faces=t=>bg([[0,'#F6E3C4'],[1,'#E9CBA6']])+['joy','worry','fear','effort','sad','awe'].map((m,i)=>[['baker','front',0],['girl','tq',1],['digger','front',1]].map(([n,v,big],j)=>G(`translate(${170+i*316} ${330+j*350})`,HEAD[v](q=>q*(n=='girl'?250:270),CAST[n],{e:em(m),look:[.3,0],bl:0,big}))).join('')).join('');

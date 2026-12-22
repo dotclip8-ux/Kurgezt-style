@@ -1,0 +1,150 @@
+{
+ "total": 59.952,
+ "scenes": [
+  {
+   "id": "s01",
+   "t0": 0,
+   "vo": 1.2,
+   "dur": 3.921875,
+   "t1": 5.8219,
+   "lines": [
+    [
+     1.2,
+     "A girl in Lisbon sends her grandfather two words."
+    ],
+    [
+     4.351,
+     "Good night."
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "t0": 5.8219,
+   "vo": 6.1719,
+   "dur": 6.718625,
+   "t1": 13.3905,
+   "lines": [
+    [
+     6.172,
+     "He lives in Brazil, six thousand kilometers away."
+    ],
+    [
+     9.536,
+     "You might think her message flies through space."
+    ],
+    [
+     12.16,
+     "It doesn't."
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "t0": 13.3905,
+   "vo": 13.6405,
+   "dur": 3.165583,
+   "t1": 17.5561,
+   "lines": [
+    [
+     13.64,
+     "It dives. Down the wall, under the street, and into the sea."
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "t0": 17.5561,
+   "vo": 17.8561,
+   "dur": 8.595667,
+   "t1": 26.9018,
+   "lines": [
+    [
+     17.856,
+     "Almost everything we send between continents runs through cables on the ocean floor."
+    ],
+    [
+     23.363,
+     "In the deep sea, they are only as thick as a garden hose."
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "t0": 26.9017,
+   "vo": 27.2018,
+   "dur": 4.695958,
+   "t1": 32.4977,
+   "lines": [
+    [
+     27.202,
+     "Inside are threads of glass, thin as a hair."
+    ],
+    [
+     30.031,
+     "Her words become flashes of light."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "t0": 32.4977,
+   "vo": 32.7977,
+   "dur": 4.443042,
+   "t1": 38.2407,
+   "lines": [
+    [
+     32.798,
+     "They race past mountains nobody has climbed, and animals nobody has named."
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "t0": 38.2408,
+   "vo": 38.5908,
+   "dur": 7.560333,
+   "t1": 46.6511,
+   "lines": [
+    [
+     38.591,
+     "About two hundred times a year, a cable breaks."
+    ],
+    [
+     41.53,
+     "Then a ship sails out, and fishes for it in the dark, with a hook on a very long rope."
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "t0": 46.6511,
+   "vo": 46.9511,
+   "dur": 2.736875,
+   "t1": 50.388,
+   "lines": [
+    [
+     46.951,
+     "And people join the glass again, thread by thread."
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "t0": 50.388,
+   "vo": 50.788,
+   "dur": 3.763542,
+   "t1": 59.9515,
+   "lines": [
+    [
+     50.788,
+     "All so that, faster than you can blink,"
+    ],
+    [
+     53.182,
+     "an old man can smile."
+    ]
+   ]
+  }
+ ]
+}
