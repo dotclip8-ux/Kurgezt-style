@@ -888,6 +888,7 @@ Give this section, the output video, 12+ output frames and the study frames to a
 | Sound discipline | list each sound effect and the visible event that causes it | |
 | Originality | no channel name, logo, bird, sticker, sponsor card or copied reference frame | |
 | Facts | each number and place in the script has a source | |
+| YPP safety | points 1–5 of `references/ypp-safety.md` (repo root); give the critic that file too | |
 
 Put reference and output **side by side** at the same shot size for at least six pairs (close-up, two-shot, wide, isometric or map, diagram, effect). Log each problem:
 

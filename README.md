@@ -8,6 +8,7 @@ Everything needed to make new videos in this style.
 | `kurzgesagt_style/engine/` | the newest code for drawing, motion, sound and rendering |
 | `kurzgesagt_style/refs/` | study frames, shot list and transcript |
 | `PROMPT.md` | the full, detailed video prompt |
+| `references/ypp-safety.md` | the YPP safety checklist for every channel and style |
 | `films/` | three finished films, each with its video and full source |
 
 ## Make a new video
@@ -27,6 +28,7 @@ If the AI does not start by itself, say:
 - **Real characters.** Separate drawings for front, three-quarter, profile and rear views. No stick figures and no still pictures posing as animation.
 - **Honest review.** A separate critic grades with pass / revise / unverified only, with exact times. Fix, then review again.
 - **Deliver two files:** the finished MP4 and a ZIP with the full editable source code.
+- **YPP safety.** Follow `references/ypp-safety.md` in every project, from planning to archive.
 
 The full version of these rules is in `PROMPT.md`.
 
@@ -38,10 +40,10 @@ The full version of these rules is in `PROMPT.md`.
    - `python audio/own_voice.py voice_in/s01.wav voice_in/s02.wav ...` for one file per scene
    - `python audio/own_voice.py voice_in/narration.mp3 0 12.5 20.1` for one long file and the second where each scene starts
    - Without audio: write the script in `audio/voice.py` and run it.
-4. Write `PLAN.md`, then design a **new cast, new sets and new scenes**. Do not copy anything from `films/`, `sets_examples/` or `refs/` into the video.
+4. Compare with the channel's earlier Visual Layout Fingerprints (`references/ypp-safety.md`). Write `PLAN.md` with the new fingerprint, then design a **new cast, new sets and new scenes**. Do not copy anything from `films/`, `sets_examples/` or `refs/` into the video.
 5. Use the code in `engine/`, not the simpler code printed in `SKILL.md`. Follow every rule in Verified Lessons.
 6. Build and check: `bash compositor/check.sh`, stills, full render, sound, film. The commands are in `engine/README.md`.
-7. Review the film with a separate critic (`SKILL.md`, section 10), fix what it finds, and review again. Then export the MP4 and the source ZIP.
+7. Review the film with a separate critic (`SKILL.md`, section 10), fix what it finds, and review again. Then export the MP4 and the source ZIP. The ZIP includes `credits.txt` and `ypp-proof.md`. The delivery note says whether YouTube's Altered/Synthetic Content box must be ticked.
 8. Add each new bug, its cause and its exact fix to Verified Lessons, and put shared code upgrades back into `kurzgesagt_style/engine/`.
 
 Keep this repo private: the pictures in `refs/` come from Kurzgesagt videos.
