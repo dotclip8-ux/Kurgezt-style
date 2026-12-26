@@ -61,7 +61,7 @@ for t in(7.25,8.5):put(fx,t,pp(620,.14),-12)
 for t in(8.55,9.6):bubbles(t,t+.45,26,-10,520)
 put(fx,9.95,whoosh(1.0,700),-9);put(fx,10.4,thud(.7,48),-8);put(fx,10.7,rumble(1.9,.3,.5,70),-10);bubbles(13.3,15.0,7,-14,260)
 for i in range(22):put(fx,15.45+1.55*(i/22)**.8,click(),-16)          # years counter
-for i in range(16):put(fx,18.0+i*(76*1.55/.62/185/4),thud(.16,70),-21,-.4+i*.05)     # walking
+for i in range(16):put(fx,17.9+i*(76*1.55/.62/185/4),thud(.16,70),-21,-.4+i*.05)     # walking
 for t in(23.0,23.35,23.8):put(fx,t,splash(.8),-13)
 put(fx,24.0,rush(1.3,600),-17)
 for i in range(4):put(fx,25.41+i*.42,pp(420+i*110,.13),-14,-.6+i*.4)

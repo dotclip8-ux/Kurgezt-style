@@ -14,7 +14,7 @@ S.s14=T=>shots(T,[
  +look(cx,cy,1.0+u*.03,b+school(cx,cy,34,lp(280,140,sweep),lp(240,120,sweep),T,{s:.62,c:['#FFD23F','#E8901C']})
  +[0,1].map(i=>{const a=a0+i*Math.PI,x=cx+Math.cos(a)*372,y=cy+Math.sin(a)*372*.9;return whaleTop('hump',x,y,430,T+i,{rot:f1(a*57.3+180),amp:40,w:5})}).join(''))
  +lab(T,269.0,271.4,310,170,'Bubble netting',{fill:'#1F9EB8',z:68,ptr:'none'})},'x',.45],
-[271.45,T=>{const u=T-271.45,R=410,lon=-152,lat=38,cx=960,cy=590;const pj=d3.geoOrthographic().rotate([-lon,-lat]).scale(R).translate([cx,cy]).clipAngle(90).precision(.5),pa=d3.geoPath(pj).digits(1);
+[271.45,T=>{const u=T-271.45,R=410,lon=-163+u*2,lat=38,cx=960,cy=590;const pj=d3.geoOrthographic().rotate([-lon,-lat]).scale(R).translate([cx,cy]).clipAngle(90).precision(.5),pa=d3.geoPath(pj).digits(1);
  const route=[[-150,57],[-158,48],[-163,38],[-161,28],[-156,21]],k=EASE.soft(seg(T,272.2,275.4)),N0=pj(route[0]),S0=pj(route[4]),W=pj(alongLL(route,k));
  const summer=seg(T,275.5,276.0),winter=seg(T,278.2,278.7);
  const inset=(x,y,s,inner,ring)=>G(`translate(${x} ${y}) scale(${s})`,`<circle r="262" fill="#06103A"/>`+clipShape(circ(0,0,248),inner)+`<circle r="248" fill="none" stroke="${ring}" stroke-width="18"/>`);

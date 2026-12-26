@@ -24,7 +24,7 @@ S.s13=T=>shots(T,[
  +whale('hump',mx,my,.9,{t:T,amp:14,rot:-24,eye:'happy'})+whale('calf',cx,cy,.4,{t:T*1.5,amp:30,rot:lp(-8,0,seg(u,1.8,2.8)),eye:up>.9?'happy':'closed'})
  +`<g opacity=".4">${swell(wl+6,T,'#2AA0CC',7,1.5)}</g>`+foam(wl+14,T,9,6)+(up>.92?v_spout(cx+138,cy-34,T,252.95,.55):'')
  +lab(T,251.2,253.0,470,200,'A gentle nudge',{fill:'#1B5AA8',z:58,ptr:'none'})+lab(T,253.15,254.9,470,200,'First breath',{fill:'#C9395C',z:66,ptr:'none'})},'w',.45],
-[254.65,T=>{const u=T-254.65,fill=lp(.22,.75,EASE.soft(seg(u,.1,1.6))),fat=seg(T,257.4,258.6);return water('blue','deep',.45)+snow(T,{a:.35,vy:-8})+glow2(700,600,560,'#FFD98A',.25)
+[254.65,T=>{const u=T-254.65,fill=lp(.22,.75,EASE.soft(seg(u,.1,1.6))),fat=seg(T,257.4,258.6);return water('blue','deep',.45)+deeps(T)+snow(T,{a:.35,vy:-8})+glow2(700,600,560,'#FFD98A',.25)
  +f_milk(660,610,T,fill,1.1*pop(u))+whale('calf',lp(1900,1420,EASE.out(seg(u,.4,1.6))),700+Math.sin(T*2)*14,.52,{t:T*1.3,amp:36,dir:-1,eye:T>256.5?'happy':'wide'})
  +lab(T,255.6,257.3,660,185,'Thick and creamy',{fill:'#C8861E',z:58,ptr:'none'})
  +(fat>0?bigT(T,257.45,260.5,660,185,`35–50% fat`,{z:118,c:'#E0702E'})+G(`translate(1420 320) scale(${pop(T-257.6)})`,`<circle r="190" fill="#0E1448"/><circle r="120" fill="none" stroke="#3A5AB0" stroke-width="70"/><circle r="120" fill="none" stroke="#FFD23F" stroke-width="70" stroke-dasharray="${f1(754*lp(0,.43,fat))} 754" transform="rotate(-90)"/>`+f_heart(0,4,1.6,'#FFF0C8')):'')},'i',.45],

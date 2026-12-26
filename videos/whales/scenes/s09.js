@@ -7,7 +7,7 @@ const g_hand=(T)=>{const fing=(x,y,len,a,w=62)=>`<g transform="translate(${x} ${
  return`<rect x="-320" y="-320" width="640" height="640" fill="#2A4A98"/>`+G(`translate(0 ${f1(Math.sin(T*2)*6)})`,fing(-86,20,190,-8)+fing(-20,0,226,-2)+fing(48,4,214,4)+fing(112,30,160,11,56)+fing(-120,150,130,-50,70)+`<path d="M-124 10Q10 -40 146 20Q156 150 112 220V420H-86V230Q-140 160 -124 10Z" fill="#C9764A"/><path d="M60 0Q156 30 146 20Q156 150 112 220V420H60Z" fill="#A45240"/>`)};
 S.s09=T=>shots(T,[
 [136.8,T=>{const u=T-136.8;return water('gold','blue',.25)+rays(T,{x:1200,a:.3,sp:600,n:8})+lid(90,T,{a:.8})+deeps(T)+snow(T,{a:.35,vx:-70,vy:0})
- +look(960,540,1.0+u*.014,whale('blue',lp(300,800,EASE.out(seg(u,0,4.4))),420+Math.sin(T*1.2)*14,.94,{t:T,amp:24,eye:'happy'})+whale('hump',lp(1900,1180,EASE.out(seg(u,.1,4.4))),780+Math.sin(T*1.2+2)*14,.82,{t:T+1,amp:30,eye:'happy'}))
+ +look(960,540,1.0+u*.014,whale('blue',lp(420,900,seg(u,0,4.8)),420+Math.sin(T*1.2)*14,.94,{t:T,amp:24,eye:'happy'})+whale('hump',lp(1620,1100,seg(u,0,4.8)),780+Math.sin(T*1.2+2)*14,.82,{t:T+1,amp:30,eye:'happy'}))
  +lab(T,137.3,141.5,960,190,'Baleen whales',{fill:'#1B5AA8',z:66,ptr:'none'})},'w',.5],
 [141.6,T=>{const u=T-141.6,teeth=seg(T,142.0,142.4)*(1-seg(T,142.9,143.2)),cur=EASE.out(seg(T,143.3,144.6)),drop=EASE.out(seg(u,.05,.8));
  // one head in side view: eye, upper jaw with the baleen, lower jaw joined at the corner of the mouth
@@ -28,7 +28,7 @@ S.s09=T=>shots(T,[
  return water('deep','abyss',.2)+snow(T,{a:.3,vy:-10})+lens(sx,590,380,`<rect x="-380" y="-380" width="760" height="760" fill="#6A1F4A"/>`+G(`scale(${1.02+u*.03})`,`<rect x="-400" y="-420" width="800" height="120" fill="#2C3A70"/>`+g_curtain(T,-330,330,-305,640,7,{sag:0,w:1.6})),{ring:'#FFF0CC',w:18,s:pop(u)})
  +(nail>0?G(`translate(1410 600) scale(${pop(T-146.55)})`,lens(0,0,290,g_hand(T),{ring:'#FFF0CC',w:18})):'')
  +(T>147.4?`<text x="1070" y="560" font-family="Montserrat" font-weight="700" font-size="150" fill="#FFD23F" text-anchor="middle">=</text>`:'')
- +lab(T,145.8,148.9,sx,140,'Keratin',{fill:'#C8861E',z:72,ptr:'none'})+lab(T,147.25,148.9,1410,960,'Fingernails',{fill:'#C9764A',z:56,ptr:'none'})},'x',.4],
+ +lab(T,145.8,148.9,sx,102,'Keratin',{fill:'#C8861E',z:72,ptr:'none'})+lab(T,147.25,148.9,1410,960,'Fingernails',{fill:'#C9764A',z:56,ptr:'none'})},'x',.4],
 [148.8,T=>{const u=T-148.8,a=EASE.in?EASE.in(seg(u,0,3.4)):Math.pow(seg(u,0,3.4),2),wx=lp(-350,900,a),open=EASE.travel(seg(T,151.2,152.2));return water('blue','deep',.35)+rays(T,{x:1300,a:.2,sp:500})+deeps(T,{fishes:0})+snow(T,{a:.4,vx:-60-a*900,vy:0})
  +(a>.15?[...Array(9)].map((_,i)=>{const x=wx-560-rnd(i)*400,y=300+i*68;return`<path d="M${f1(x)} ${y}h${f1(-120-rnd(i*3)*260*a)}" stroke="#CFF4FF" stroke-width="9" stroke-linecap="round" opacity="${f1(a*.6)}"/>`}).join(''):'')
  +swarm(1500,540,170,330,250,T,1.5)+whale('blue',wx,600+Math.sin(T*2)*10,1.02,{t:T*1.6,amp:34,gulp:open*.45})

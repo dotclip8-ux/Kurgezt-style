@@ -11,7 +11,7 @@ const icon=i=>[
 // one round badge. done = tick in the corner
 const badge=(i,x,y,r,{done=0,s=1,dim=0}={})=>{if(s<=0)return'';const[n,c]=BADGE[i],k=r/62*s;return G(`translate(${f1(x)} ${f1(y)}) scale(${f1(k*100)/100})`,`<circle cx="6" cy="9" r="62" fill="#050620" opacity=".4"/><circle r="62" fill="#FFF0CC"/><circle r="51" fill="${dim?mix(c,'#23254A',.7):c}"/><g opacity="${dim?.45:1}">${icon(i)}</g>${done?`<circle cx="42" cy="42" r="23" fill="#35C27A" stroke="#FFF0CC" stroke-width="6"/><path d="M32 42l8 8 13 -15" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`:''}`)};
 // chapter marker: badge n pops large in the middle, then the row of seven slides in at the top with n lit
-const CHPOS=[[370,330],[1540,330],[320,190],[960,290],[1550,300],[360,330],[300,170]];   // where each big badge appears
+const CHPOS=[[370,330],[1540,330],[1560,250],[960,290],[1550,300],[360,330],[300,170]];   // where each big badge appears
 const chapter=(T,t0,n,{y=92,hold=3.6}={})=>{const u=T-t0;if(u<0||u>hold+.5)return'';const out=1-EASE.travel(seg(u,hold,hold+.5));
  const fly=EASE.travel(seg(u,1.45,2.15)),[cx,cy]=CHPOS[n],gap=108;let o='';
  for(let i=0;i<7;i++){const x=960+(i-3)*gap;if(i==n)continue;o+=badge(i,x,y-(1-EASE.out(seg(u,1.4+i*.04,2.0+i*.04)))*240-(1-out)*240,40,{done:i<n,dim:i>n})}
