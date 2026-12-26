@@ -1,0 +1,34 @@
+// 7  heat exchangers and pressure 100.4 - 120.4
+// warm artery (red) twined with cool veins (blue); beads carry heat across
+const h_twine=(T,x0,x1,y,amp,ph,c,w)=>{let d='';for(let x=x0;x<=x1;x+=30)d+=(d?'L':'M')+x+' '+f1(y+Math.sin((x-x0)*.0105+ph)*amp);return`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`};
+const h_beads=(T,x0,x1,y,amp,ph,dir,c,n=12)=>[...Array(n)].map((_,i)=>{const q=((i/n+T*.11*dir)%1+1)%1,x=lp(x0,x1,q);return`<circle cx="${f1(x)}" cy="${f1(y+Math.sin((x-x0)*.0105+ph)*amp)}" r="17" fill="${c(q)}"/>`}).join('');
+const h_rbc=(x,y,r,a)=>`<g transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(a)}) scale(1 .72)"><circle r="${r}" fill="#E4455E"/><circle r="${r*.48}" fill="#A8243F"/></g>`;
+S.s07=T=>shots(T,[
+[100.4,T=>{const u=T-100.4,glow=seg(T,101.6,102.4),ves=[-1,1].map(k=>`<path d="M${k*5} 170Q${k*5} 440 ${k*150} 514" stroke="#FF5A5A" stroke-width="11"/><path d="M${k*24} 170Q${k*24} 420 ${k*158} 492M${k*44} 390Q${k*70} 484 ${k*150} 528" stroke="#5AD6FF" stroke-width="8"/>`).join(''),
+ beads=[...Array(10)].map((_,i)=>{const k=i%2?1:-1,q=(T*.6+i*.1)%1,a=1-q;return`<circle cx="${f1(k*(5*a*a+10*a*q+150*q*q))}" cy="${f1(170*a*a+880*a*q+514*q*q)}" r="8" fill="#FFD23F" opacity="${f1(Math.sin(q*Math.PI))}"/>`}).join('');
+ return water('blue','cold',.35)+deeps(T)+snow(T,{a:.4,vx:-80,vy:4})+glow2(960,720,620,'#2C7AC0',.4)
+ +look(960,620,1.0+u*.03,whaleTop('hump',960,200,1300,T,{rot:0,amp:5,over:`<g opacity="${f1(glow)}" fill="none" stroke-linecap="round">${ves}${beads}</g>`}))
+ +lab(T,102.65,104.6,1500,760,'Heat exchanger',{fill:'#C9395C',z:62,ptr:'none'})},'w',.5],
+[104.55,T=>{const u=T-104.55,hot=q=>mix('#FFD23F','#5AD6FF',q),veins=[452,628],wav=(x,y)=>y+Math.sin(x*.012+y)*9;
+ const tube=(y,c,w)=>{let d='';for(let x=-80;x<=1460;x+=40)d+=(d?'L':'M')+x+' '+f1(wav(x,y));return`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`};
+ return bg([[0,'#1C3A7A'],[1,'#0E1A4A']])+snow(T,{a:.35,vx:-40,vy:0})+look(960,540,1.0+u*.009,
+ `<path d="M-160 190Q760 150 1420 320Q1820 440 1840 540Q1820 650 1420 770Q760 930 -160 890Z" fill="#6C8AD0"/><path d="M-160 208Q760 170 1412 334Q1800 450 1820 540Q1800 640 1412 756Q760 910 -160 872Z" fill="#2C3A70"/><path d="M-160 620Q760 720 1500 640Q1760 600 1820 540Q1800 640 1412 756Q760 910 -160 872Z" fill="#222C5C"/>`
+ +veins.map(y=>`<path d="M1455 540Q1620 540 1600 ${(540+y)/2}Q1590 ${y} 1460 ${f1(wav(1460,y))}" stroke="#9A6AD0" stroke-width="38" fill="none" stroke-linecap="round"/>`).join('')
+ +`<path d="M-80 540H1455" stroke="#9A1F3A" stroke-width="112" stroke-linecap="round"/><path d="M-80 530H1455" stroke="#E4455E" stroke-width="78" stroke-linecap="round"/>`
+ +veins.map(y=>tube(y,'#1C5AA8',56)+tube(y,'#4AA8E8',36)).join('')
+ +[...Array(10)].map((_,i)=>{const q=(i/10+T*.12)%1;return`<circle cx="${f1(lp(-60,1450,q))}" cy="535" r="21" fill="${hot(q*.85)}"/>`}).join('')
+ +veins.map((y,j)=>[...Array(10)].map((_,i)=>{const q=(i/10+T*.12+j*.05)%1,x=lp(1450,-60,q);return`<circle cx="${f1(x)}" cy="${f1(wav(x,y))}" r="13" fill="${hot(1-q*.9)}"/>`}).join('')).join('')
+ +(T>106.8?[0,1,2,3,4].map(i=>{const x=420+i*230,q=(T*1.1+i*.3)%1,o=f1(Math.sin(q*Math.PI)*seg(T,106.8,107.3));return`<g opacity="${o}" fill="#FFD23F"><path transform="translate(${x} ${f1(lp(500,450,q))})" d="M0 -22L22 12H-22Z"/><path transform="translate(${x+90} ${f1(lp(578,628,q))})" d="M0 22L22 -12H-22Z"/></g>`}).join(''):''))
+ +G(`translate(1650 210) scale(${pop(u-.5)})`,`<circle r="150" fill="#2C3A70" stroke="#FFF0CC" stroke-width="11"/><circle r="52" fill="#E4455E" stroke="#9A1F3A" stroke-width="12"/>${[...Array(8)].map((_,i)=>`<circle cx="${f1(Math.cos(i*TAU/8)*94)}" cy="${f1(Math.sin(i*TAU/8)*94)}" r="27" fill="#4AA8E8" stroke="#1C5AA8" stroke-width="8"/>`).join('')}`)
+ +(T>105.1?`<path d="M430 165V478" stroke="#FFF0CC" stroke-width="7" stroke-linecap="round" opacity="${seg(T,105.1,105.4)}"/><circle cx="430" cy="494" r="12" fill="#FFF0CC" opacity="${seg(T,105.1,105.4)}"/>`:'')+(T>107.2?`<path d="M1120 940V668" stroke="#FFF0CC" stroke-width="7" stroke-linecap="round" opacity="${seg(T,107.2,107.5)}"/><circle cx="1120" cy="650" r="12" fill="#FFF0CC" opacity="${seg(T,107.2,107.5)}"/>`:'')
+ +lab(T,104.9,111.1,430,125,'Warm, from the heart',{fill:'#C9395C',z:50,ptr:'none'})+lab(T,107.0,111.1,1120,1025,'Cool, from the tips',{fill:'#1C6AB8',z:50,ptr:'none'})+lab(T,109.2,111.1,1080,125,'Heat stays in',{fill:'#C8861E',z:54,ptr:'none'})},'i',.45],
+[111.1,T=>{const u=T-111.1,d=EASE.soft(seg(T,111.3,115.8)),sq=EASE.travel(seg(T,113.9,115.6));const wx=900+u*40,wy=lp(540,600,d);
+ return water('blue','abyss',.2+d*.75)+snow(T,{a:.4,vy:-90,n:100})+[0,1,2].map(i=>{const k=(u*.5+i/3)%1;return`<ellipse cx="${wx}" cy="${wy}" rx="${f1(1000*(1-k)+420)}" ry="${f1(640*(1-k)+210)}" fill="none" stroke="#B98CFF" stroke-width="${f1(5+k*12)}" opacity="${f1(k*.5*seg(u,.6,1.4))}"/>`}).join('')
+ +(sq>0?[...Array(8)].map((_,i)=>{const s=i<4?-1:1,x=wx-270+(i%4)*200,y=wy+s*lp(300,215,sq)+Math.sin(T*7+i)*5;return`<path transform="translate(${x} ${y}) scale(1 ${-s})" d="M0 0L52 -48H22V-150H-22V-48H-52Z" fill="#9A55D8" opacity="${seg(T,113.9,114.3)}"/>`}).join(''):'')
+ +G(`translate(${wx} ${wy}) scale(1 ${1-sq*.07}) translate(${-wx} ${-wy})`,whale('sperm',wx,wy,1.12,{t:T,amp:20,rot:9,over:`<g opacity="${seg(T,112.6,113.2)}"><ellipse cx="-40" cy="-2" rx="${130}" ry="${f1(78-sq*30)}" fill="#1E0F3A" opacity=".55"/><g transform="translate(-40 -2) scale(.74 ${f1((1-sq*.42)*.8)})" fill="none" stroke="#F4E6FF" stroke-width="13" stroke-linecap="round"><path d="M-140 -62Q20 -100 150 -68"/>${[-120,-70,-20,30,80,130].map(x=>`<path d="M${x} -76Q${x+56} 0 ${x+6} 76"/>`).join('')}</g></g>`}))
+ +chapter(T,111.35,2,{hold:3.3})+lab(T,114.3,116.3,360,930,'Ribs fold safely',{fill:'#7A3CC0',z:56,ptr:'none'})},'x',.5],
+[116.25,T=>{const u=T-116.25;const wall=(y,s)=>`<path d="M-200 ${y}${[...Array(14)].map((_,i)=>`Q${-120+i*160} ${y+s*(34+Math.sin(T*3+i)*8)} ${-40+i*160} ${y}`).join('')}V${y-s*500}H-200Z" fill="#8E1F4E"/>`;
+ return bg([[0,'#D8486A'],[.5,'#C03A62'],[1,'#A82C58']])+wall(210,1)+wall(870,-1)+[...Array(18)].map((_,i)=>{const x=((i*137+T*(150+rnd(i)*90))%2200)-140,y=300+rnd(i*5)*480+Math.sin(T*2+i)*18;return h_rbc(x,y,54+rnd(i*3)*26,Math.sin(T+i)*30)}).join('')
+ +[0,1,2,3,4].map(i=>{const x=250+i*360+u*40,y=430+rnd(i*7)*230,t0=116.9+i*.28,k=seg(T,t0,t0+.5),gone=seg(T,t0+.5,t0+.8);return k<=0?'':gone>=1?'':`<g opacity="${f1(1-gone)}"><circle cx="${f1(x)}" cy="${y}" r="${f1(46*k*(1-gone*.9))}" fill="#E8FFFF" fill-opacity=".3" stroke="#E8FFFF" stroke-width="8" stroke-dasharray="16 14"/></g>`+(gone>0?bubs(x,y,T,{t0:t0+.5,t1:t0+.55,rate:80,rise:60,life:.45,r:9,sp:150}):'')}).join('')
+ +lab(T,117.3,120.6,960,975,'No gas bubbles in the blood',{fill:'#2A1450',z:54,ptr:'none'})},'i',.45]
+]);

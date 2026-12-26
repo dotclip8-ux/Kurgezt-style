@@ -56,8 +56,8 @@ mus*=g[:,None];fx*=g[:,None]
 w=int(.04*SR);env=np.sqrt(np.convolve(vo**2,np.ones(w)/w,'same'));sp=env>.012;ref=np.sqrt((vo[sp]**2).mean())
 hold=np.convolve(sp.astype(float),np.ones(int(.5*SR))/int(.5*SR),'same');dk=np.clip(hold*1.7,0,1)
 mr=np.sqrt((mus[np.abs(mus).sum(1)>1e-4]**2).mean())
-M=mus*(ref/mr)*(10**((-5.5-5.0*dk)/20))[:,None];F=fx*ref*2.6*(10**(-4.0*dk/20))[:,None]
+M=mus*(ref/mr)*(10**((-7.5-1.5*dk)/20))[:,None];F=fx*ref*1.6*(10**(-4.0*dk/20))[:,None]
 out=vo[:,None]+M+F;out/=np.abs(out).max()/.85;sf.write('audio/premix.wav',out,SR)
 print('voice/music under speech dB',round(20*np.log10(ref/(np.sqrt((M[dk>.95]**2).mean())+1e-9)),1),'| voice/fx',round(20*np.log10(ref/(np.sqrt((F[dk>.95]**2).mean())+1e-9)),1))
 L=float([l for l in subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','audio/premix.wav','-af','ebur128','-f','null','-'],stderr=subprocess.PIPE,text=True).stderr.splitlines() if 'I:' in l][-1].split()[1])
-subprocess.run(['ffmpeg','-y','-v','error','-i','audio/premix.wav','-af',f'volume={-15-L:.2f}dB,alimiter=limit=0.82:attack=3:release=60:level=disabled','-ar','48000','audio/mix.wav'],check=True)   # fixed gain keeps real silence silent
+subprocess.run(['ffmpeg','-y','-v','error','-i','audio/premix.wav','-af',f'volume={-15-L:.2f}dB,alimiter=limit=0.78:attack=3:release=60:level=disabled','-ar','48000','audio/mix.wav'],check=True)   # fixed gain keeps real silence silent

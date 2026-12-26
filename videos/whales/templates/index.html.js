@@ -1,0 +1,8 @@
+// page shell used by the renderer and the still tool
+const fs=require('fs'),path=require('path'),ROOT=path.join(__dirname,'..');
+const RIG=['limbs','cast','heads','body'].map(n=>`rigs/${n}.js`);   // fixed order first, then every other file in rigs/
+const FILES=['core/kit.js','core/registry.js',...RIG,...fs.readdirSync(path.join(ROOT,'rigs')).filter(f=>f.endsWith('.js')).sort().map(f=>'rigs/'+f).filter(f=>!RIG.includes(f)),...['sets','fx','templates','scenes'].flatMap(d=>fs.readdirSync(path.join(ROOT,d)).filter(f=>f.endsWith('.js')&&f!='index.html.js').sort().map(f=>d+'/'+f)),'compositor/timeline.js'];
+const FONTS=[['Montserrat','montserrat',700],['Figtree','figtree',600],['Share Tech Mono','share-tech-mono',400],['Federo','federo',400]];
+const F=(p,n)=>`data:font/woff2;base64,${fs.readFileSync(path.join(ROOT,`node_modules/@fontsource/${p}/files/${p}-latin-${n}-normal.woff2`)).toString('base64')}`;
+const J=f=>{try{return fs.readFileSync(path.join(ROOT,f),'utf8')}catch{return 'null'}};
+module.exports={FONTS,html:()=>`<style>${FONTS.map(([f,p,w])=>`@font-face{font-family:'${f}';font-weight:${w};src:url(${F(p,w)})}`).join('')}body{margin:0;background:#000}svg{display:block}</style><svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080"></svg>${['d3-array','d3-geo'].map(n=>{const f=path.join(ROOT,`node_modules/${n}/dist/${n}.min.js`);return fs.existsSync(f)?`<script>${fs.readFileSync(f,'utf8')}</script>`:''}).join('')}<script>const TIMING=${J('timing.json')},WORDS=${J('words.json')},COAST=${J('geo/coast.json')},GLOBE=${J('geo/globe.json')};\n${FILES.map(f=>`/* ${f} */\n`+fs.readFileSync(path.join(ROOT,f),'utf8')).join('\n')}</script>`};

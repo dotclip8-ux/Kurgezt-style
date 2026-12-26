@@ -1,0 +1,11 @@
+File | Source URL | Author | License | Where used
+node_modules/@fontsource/montserrat (700) | https://github.com/JulietaUla/Montserrat (npm @fontsource/montserrat) | The Montserrat Project Authors | SIL Open Font License 1.1 | titles, numbers, ribbon
+node_modules/@fontsource/figtree (600) | https://github.com/erikdkennedy/figtree (npm @fontsource/figtree) | The Figtree Project Authors | SIL Open Font License 1.1 | labels and notes
+node_modules/@fontsource/share-tech-mono (400) | https://fonts.google.com/specimen/Share+Tech+Mono (npm @fontsource/share-tech-mono) | Carrois Apostrophe | SIL Open Font License 1.1 | depth and dive-time readout (1:14-1:21)
+node_modules/@fontsource/federo (400) | https://fonts.google.com/specimen/Federo (npm @fontsource/federo) | Cyreal | SIL Open Font License 1.1 | loaded by the engine, no text in this film uses it
+geo/globe.json | https://www.naturalearthdata.com/ | Natural Earth | Public domain | the globe at 3:18, 4:31 and 5:21
+d3-array, d3-geo (code library) | https://github.com/d3 | Mike Bostock | ISC License | map projection for the globe
+
+Narration: supplied by the channel owner (voice_in/narration.wav), used unchanged.
+Music and sound effects: synthesised from sine waves and noise by audio/score.py and audio/mix.py. No samples, no outside tracks, no AI music model.
+Pictures: every drawing is SVG built by the code in this folder. No outside images, clips or AI-generated pictures.

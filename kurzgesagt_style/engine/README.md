@@ -24,7 +24,7 @@ bash compositor/assemble.sh && python compositor/pops.py      # 4. film + glitch
 | `sets/` | `setMood()` + `tn()`: one drawing in noon, ash, dusk, night, dawn, ruin light. `globe()`, `alongLL()`: put cities, routes and moving points on the globe. `earth(x,y,r,T)`: globe with real Natural Earth land (needs `geo/globe.json`, included) |
 | `sets_examples/` | how a detailed interior, street and props are built. **Not loaded.** Study only |
 | `fx/` | billowing clouds, column, falling stones, mounds, ground wave, flakes |
-| `templates/` | `qpath` (point on a drawn curve, for anything that travels along a line), `stars`, `dark` (light hole), camera, shake, clip, clock tag, blur, pose blending, page shell |
+| `templates/` | `qpath` (point on a drawn curve, for anything that travels along a line), `stars`, `dark` (light hole), camera, shake, clip, clock tag, blur, pose blending, page shell; `shots`, `xfade`, `iris`, `push`, `lab`, `bigT` (`t_shots.js`: many shots per scene, timed labels) |
 | `scenes/` | one file per scene: `S.s01 = T => svg` |
 | `compositor/` | timeline with joins, still tool, parallel renderer, contact sheets, glitch scan |
 | `audio/` | voice, word times, instruments and effects (`mix.py`), your music and cues (`score.py`) |
