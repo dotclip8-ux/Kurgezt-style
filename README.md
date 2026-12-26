@@ -4,7 +4,7 @@ Everything needed to make new videos in this style.
 
 | Folder | What is inside |
 |---|---|
-| `kurzgesagt_style/SKILL.md` | the style rules and 59 Verified Lessons |
+| `kurzgesagt_style/SKILL.md` | the style rules and 64 Verified Lessons |
 | `kurzgesagt_style/engine/` | the newest code for drawing, motion, sound and rendering |
 | `kurzgesagt_style/refs/` | study frames, shot list and transcript |
 | `PROMPT.md` | the full, detailed video prompt |
@@ -42,7 +42,7 @@ The full version of these rules is in `PROMPT.md`.
    - Without audio: write the script in `audio/voice.py` and run it.
 4. Compare with the channel's earlier Visual Layout Fingerprints (`references/ypp-safety.md`). Write `PLAN.md` with the new fingerprint, then design a **new cast, new sets and new scenes**. Do not copy anything from `films/`, `sets_examples/` or `refs/` into the video.
 5. Use the code in `engine/`, not the simpler code printed in `SKILL.md`. Follow every rule in Verified Lessons.
-6. Build and check: `bash compositor/check.sh`, stills, full render, sound, film. The commands are in `engine/README.md`.
+6. Build and check: `bash compositor/check.sh`, stills, full render, sound, film. The commands are in `engine/README.md`. Send the user this first film as a preview before the critic starts.
 7. Review the film with a separate critic (`SKILL.md`, section 10), fix what it finds, and review again. Then export the MP4 and the source ZIP. The ZIP includes `credits.txt` and `ypp-proof.md`. The delivery note says whether YouTube's Altered/Synthetic Content box must be ticked.
 8. Add each new bug, its cause and its exact fix to Verified Lessons, and put shared code upgrades back into `kurzgesagt_style/engine/`.
 
