@@ -52,8 +52,8 @@ Time codes are written `CIV 3:22`. `study-047` means `refs/study-047.jpg`. **[OB
 11. Big moves use `cubic-bezier(.75,.07,.32,.89)` for 0.8 s, or `(.69,.10,.24,.89)` for 1.2 s. Never linear, never bouncy.
 12. Only small things overshoot (labels, circles): 0 → 1.17 → 1.0 in 0.45 s. Characters and cameras do not bounce.
 13. Hold the picture still for 0.5–2 s after a big move so the viewer can read it.
-14. Labels are solid boxes with a small pointer triangle and white bold sans text, 1–3 words. Never subtitle the narration.
-15. Use at least three depth planes. Far planes are paler and closer to the sky colour. Near planes are dark and may blur.
+14. Labels are solid boxes with a small pointer triangle and white bold sans text, 1–3 words. Each stays at least 1.5 s. A label says only words and numbers from the script. Never subtitle the narration.
+15. Use at least three depth planes. Far planes are paler and closer to the sky colour. Near planes are dark and may blur. Open water, sky and space need them too: far shapes, a middle group and near specks or corner plants, each at its own speed (`deeps`, `reef`).
 16. Change shot size on every cut: wide → medium → insert → wide. Never two similar framings in a row.
 17. Colour carries the story: warm means alive, safe or active; cold purple means dead or dangerous; black means unknown.
 18. Put a small joke in the *picture* (speech bubble, silly face) while the narrator stays calm and serious.
@@ -521,9 +521,9 @@ Longest breaks in the narration: NEP 1:11 (4.7 s of only wind), NEP 3:58 (4.3 s,
 ### Rules [RECIPE, based on the numbers above]
 
 - **Voice:** one calm narrator, near the microphone, 136–152 wpm. The text is dry and friendly, so the reading must not act or shout. (Tone and accent were not judged by ear: [UNMEASURED].) Do not clone the voice of the original narrator.
-- **Music:** one bed that changes with each colour world. Keep it 6–9 dB below the voice. Raise it by 3–5 dB in long pauses.
+- **Music:** one bed that changes with each colour world. Keep it 8–9 dB below the voice. Raise it by only about 1.5 dB in long pauses, so pauses still measure at least 7 dB under the words.
 - **Master:** −15 LUFS integrated, true peak at or below −1.5 dBTP.
-- **Effects:** only if a visible thing causes them: hit, spark, fire, wind, water, label pop (very soft, not for every label). **No whoosh on every cut or whip.** At most about one clear effect per beat, plus one ambience loop.
+- **Effects:** only if a visible thing causes them: hit, spark, fire, wind, water, label pop (very soft, not for every label). **No whoosh on every cut or whip:** only at chapter changes. Pops only for chapter cards, numbers and key names. Time footsteps from the stride length and ground speed, not from their own beat. At most about one clear effect per beat, plus one ambience loop.
 - **Perspective:** effects get filtered by the place. In thin gas almost none; inside a helmet low and close; in a cell soft and wet.
 - **Silence:** 0.5–1.5 s of nothing before the biggest event, at a chapter change and at the last picture. Plan it in the script as a line of its own.
 - **Order of work:** record the voice first, measure word times, then set picture beats on key words. A label pops on the word it shows, 0–3 frames early.
@@ -924,7 +924,7 @@ Fix every *revise*, render again, and let the critic look again. Stop when no li
 
 ## Verified Lessons
 
-Bugs that really happened while making films with this skill (3 films so far), their root cause, and the rule that fixed them. **Read this before writing code. After each new film, add its bugs here** (same columns; only bugs that were seen in rendered frames and fixed).
+Bugs that really happened while making films with this skill (4 films so far), their root cause, and the rule that fixed them. **Read this before writing code. After each new film, add its bugs here** (same columns; only bugs that were seen in rendered frames and fixed).
 
 Status: **C** = fix confirmed by the separate critic agent. **S** = fix checked by the maker in new frames only.
 
@@ -992,6 +992,28 @@ Also: speech recognition invents words in silence, so keep only times inside the
 | 46 | A strongly tilted head showed a square neck | The neck did not follow the head | With a tilt over 25 degrees the neck is a round stroke from shirt to head (done in `rigs/body.js`) | S |
 | 47 | Black page after two helpers got the same name; old stills looked like new ones | All files share one page, and old output was still in the folder | Run `compositor/check.sh` before every render. Delete old stills first | S |
 
+### Film 4: "How Whales Live in the Ocean" (326 s, 17 lessons)
+
+| # | What was seen | Root cause | Exact rule | Status |
+|---|---|---|---|---|
+| 48 | The music bed fought the voice (10.5 dB under it, but loud in the pauses) | The mixer ducked by 5 dB, so pauses jumped up | Keep the bed 8 to 9 dB under the voice and raise it only 1.5 dB in pauses; limiter at 0.78 keeps the true peak at -1.5 dBFS (done in `audio/mix.py`) | C |
+| 49 | Every chapter began with a hard cut | `shots()` ignores the join of a scene's first shot | Set the change between scenes in `JOIN` in `compositor/timeline.js` | C |
+| 50 | A squid was solid black | A colour string was passed where the function wanted a list | Look at a still of every new creature once, before it goes into a scene | S |
+| 51 | A black line ran under the hills | The sky stopped above the lowest dip of the hills | The sky reaches below the lowest point of the land in front of it | S |
+| 52 | A band ran along the tail and ended in a square step | A highlight band had full width to its last point | Taper every rim band to zero width where the body gets thin | C |
+| 53 | The chapter badge and word covered the animal | One badge position for every chapter | Give each title card its own empty spot and check one frame of every card | C |
+| 54 | A sound wave seemed to come from an eye that looked like a pot | The close-up had no skin around the eye, and the wave started there | A close-up keeps enough of the body to name the part. A wave starts at the organ that makes it | C |
+| 55 | A heat exchanger read as DNA; a birth and an open mouth read as nothing | Diagrams were drawn without the body they belong to | Show the body part's outline first, then what is inside it. Draw a mouth or a birth as one connected animal | C |
+| 56 | Labels said Week 1, 2 and 4, which the narration never said | Numbers were invented to fill a picture | A label holds only words and numbers from the script | C |
+| 57 | Effects felt busy and late | A whoosh on every join, a pop on every label, footsteps on their own beat | Sound only for chapter changes and key names. Compute footsteps from the stride length and ground speed | C |
+| 58 | A small far school of fish looked like dirt | Shapes of about 40 px in the background colour | A background creature is at least 60 px long and lighter than the water | S |
+| 59 | Flat shots: one animal on a gradient | Open water has no ground to build depth from | Add distant mounds, a far school and near specks, each at its own speed, in every open-water shot | C |
+| 60 | A whale seen from above looked like a pole with loose flukes | The tail stock was closed with its own outline over separate flukes | Parts that are one animal share one outline | C |
+| 61 | Labelled gas bubbles piled into "CO2O2CO2" | Random start points and times | Repeated labelled objects get fixed lanes and evenly spaced phases, and stay off faces | C |
+| 62 | Short labels could not be read | The label started on the word and the shot ended soon after | A label stays at least 1.5 s: start it earlier or let the shot run longer | C |
+| 63 | The same side-view animal at the same size ran in two shots in a row | One drawing reused at its default | For the same subject, alternate a close-up and a small figure in a wide shot | C |
+| 64 | Squid ink read as grapes stuck to the whale's nose | It was drawn as outlined circles in front | Ink, smoke and murk are soft glows without outlines, behind the subject | S |
+
 ### Process rules that found these bugs
 
 1. Look at **every frame** of each hand contact, throw, hit and pose change. Lessons 3 and 14 were invisible in sheets with one frame per 10.
@@ -999,6 +1021,8 @@ Also: speech recognition invents words in silence, so keep only times inside the
 3. Run the glitch scan on the final video: list single frames that differ from both neighbours much more than the neighbours differ from each other. Planned camera shake will also be listed.
 4. After fixing, send the same critic agent back with "retest your findings, then look for new bugs caused by the fixes". The second pass found two bugs that the first fixes had made.
 5. Take real word times first. All scene times come from the measured voice files.
+6. Send the user a preview as soon as the first full film is rendered and you have looked at it. The critic rounds take longer, so do not keep the user waiting for them.
+7. Tell the critic what you changed, but have it check each item in the film itself. Each round found faults that stills had missed.
 
 ### Helper code
 
