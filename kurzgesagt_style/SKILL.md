@@ -924,7 +924,7 @@ Fix every *revise*, render again, and let the critic look again. Stop when no li
 
 ## Verified Lessons
 
-Bugs that really happened while making films with this skill (3 films so far), their root cause, and the rule that fixed them. **Read this before writing code. After each new film, add its bugs here** (same columns; only bugs that were seen in rendered frames and fixed).
+Bugs that really happened while making films with this skill (4 films so far), their root cause, and the rule that fixed them. **Read this before writing code. After each new film, add its bugs here** (same columns; only bugs that were seen in rendered frames and fixed).
 
 Status: **C** = fix confirmed by the separate critic agent. **S** = fix checked by the maker in new frames only.
 
@@ -991,6 +991,23 @@ Also: speech recognition invents words in silence, so keep only times inside the
 | 45 | A child fell asleep with an open laughing mouth | Only the eyes were animated | Change the mouth first, then close the eyes | S |
 | 46 | A strongly tilted head showed a square neck | The neck did not follow the head | With a tilt over 25 degrees the neck is a round stroke from shirt to head (done in `rigs/body.js`) | S |
 | 47 | Black page after two helpers got the same name; old stills looked like new ones | All files share one page, and old output was still in the folder | Run `compositor/check.sh` before every render. Delete old stills first | S |
+
+### Film 4: "How Whales Live in the Ocean" (326 s, 12 lessons)
+
+| # | What was seen | Root cause | Exact rule | Status |
+|---|---|---|---|---|
+| 48 | The music bed fought the voice (10.5 dB under it, but loud in the pauses) | The mixer ducked by 5 dB, so pauses jumped up | Keep the bed 8 to 9 dB under the voice and raise it only 1.5 dB in pauses; limiter at 0.78 keeps the true peak at -1.5 dBFS (done in `audio/mix.py`) | C |
+| 49 | Every chapter began with a hard cut | `shots()` ignores the join of a scene's first shot | Set the change between scenes in `JOIN` in `compositor/timeline.js` | C |
+| 50 | A squid was solid black | A colour string was passed where the function wanted a list | Look at a still of every new creature once, before it goes into a scene | S |
+| 51 | A black line ran under the hills | The sky stopped above the lowest dip of the hills | The sky reaches below the lowest point of the land in front of it | S |
+| 52 | A band ran along the tail and ended in a square step | A highlight band had full width to its last point | Taper every rim band to zero width where the body gets thin | S |
+| 53 | The chapter badge and word covered the animal | One badge position for every chapter | Give each title card its own empty spot and check one frame of every card | S |
+| 54 | A sound wave seemed to come from an eye that looked like a pot | The close-up had no skin around the eye, and the wave started there | A close-up keeps enough of the body to name the part. A wave starts at the organ that makes it | C |
+| 55 | A heat exchanger read as DNA; a birth and an open mouth read as nothing | Diagrams were drawn without the body they belong to | Show the body part's outline first, then what is inside it. Draw a mouth or a birth as one connected animal | C |
+| 56 | Labels said Week 1, 2 and 4, which the narration never said | Numbers were invented to fill a picture | A label holds only words and numbers from the script | C |
+| 57 | Effects felt busy and late | A whoosh on every join, a pop on every label, footsteps on their own beat | Sound only for chapter changes and key names. Compute footsteps from the stride length and ground speed | C |
+| 58 | A small far school of fish looked like dirt | Shapes of about 40 px in the background colour | A background creature is at least 60 px long and lighter than the water | S |
+| 59 | Flat shots: one animal on a gradient | Open water has no ground to build depth from | Add distant mounds, a far school and near specks, each at its own speed, in every open-water shot | S |
 
 ### Process rules that found these bugs
 

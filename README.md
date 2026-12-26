@@ -4,7 +4,7 @@ Everything needed to make new videos in this style.
 
 | Folder | What is inside |
 |---|---|
-| `kurzgesagt_style/SKILL.md` | the style rules and 47 Verified Lessons |
+| `kurzgesagt_style/SKILL.md` | the style rules and 59 Verified Lessons |
 | `kurzgesagt_style/engine/` | the newest code for drawing, motion, sound and rendering |
 | `kurzgesagt_style/refs/` | study frames, shot list and transcript |
 | `PROMPT.md` | the full, detailed video prompt |
