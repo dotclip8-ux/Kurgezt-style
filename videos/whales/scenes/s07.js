@@ -8,7 +8,7 @@ S.s07=T=>shots(T,[
  beads=[...Array(10)].map((_,i)=>{const k=i%2?1:-1,q=(T*.6+i*.1)%1,a=1-q;return`<circle cx="${f1(k*(4*a*a+12*a*q+140*q*q))}" cy="${f1(170*a*a+1000*a*q+528*q*q)}" r="8" fill="#FFD23F" opacity="${f1(Math.sin(q*Math.PI))}"/>`}).join('');
  return water('blue','cold',.35)+deeps(T)+snow(T,{a:.4,vx:-80,vy:4})+glow2(960,720,620,'#2C7AC0',.4)
  +look(960,620,1.0+u*.03,whaleTop('hump',960,200,1300,T,{rot:0,amp:5,over:`<g opacity="${f1(glow)}" fill="none" stroke-linecap="round">${ves}${beads}</g>`}))
- +lab(T,102.65,104.6,1500,780,'Heat exchanger',{fill:'#C9395C',z:62,ptr:'none'})},'w',.5],
+ +lab(T,102.65,104.6,1520,640,'Heat exchanger',{fill:'#C9395C',z:62,ptr:'none'})},'w',.5],
 [104.55,T=>{const u=T-104.55,hot=q=>mix('#FFD23F','#5AD6FF',q),veins=[452,628],wav=(x,y)=>y+Math.sin(x*.012+y)*9;
  const tube=(y,c,w)=>{let d='';for(let x=-80;x<=1460;x+=40)d+=(d?'L':'M')+x+' '+f1(wav(x,y));return`<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`};
  return bg([[0,'#1C3A7A'],[1,'#0E1A4A']])+snow(T,{a:.35,vx:-40,vy:0})+look(960,540,1.0+u*.009,

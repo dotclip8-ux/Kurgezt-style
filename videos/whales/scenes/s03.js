@@ -11,6 +11,6 @@ S.s03=T=>shots(T,[
  +lab(T,31.6,33.9,430,615,'Elephant',{fill:'#7C66A0',z:44})+lab(T,32.3,33.9,1150,722,'Dinosaur',{fill:'#2F8A72',z:44})+lab(T,30.7,33.9,830,172,'Blue whale',{fill:'#1B5AA8',z:52})+note('Sizes not to exact scale',seg(T,30.4,30.9))}],
 [34.0,T=>{const u=T-34;return water('blue','abyss',.3)+glow2(960,-60,900,'#7FE6F2',.45)+rays(T,{x:960,a:.22,lean:0,sp:520,n:8})+snow(T,{a:.35,vy:-16})
  +cam({x:u*40,y:0},.5,school(500,830,26,330,90,T,{s:.5,c:['#7FD8E8','#3A9CC4'],dir:1}))
- +deeps(T)+look(960,620,1+u*.018,whale('hump',660+u*22,735+Math.sin(T*1.3)*12,2.4,{t:T,amp:9,eye:u>2.4?'happy':'open'})+bubs(1520,700,T,{t0:35.4,rate:3,rise:110,r:11,sp:40}))
+ +deeps(T)+look(960,620,1+u*.018,whale('hump',615+u*18,735+Math.sin(T*1.3)*12,2.4,{t:T,amp:9,eye:u>2.4?'happy':'open'})+bubs(1520,700,T,{t0:35.4,rate:3,rise:110,r:11,sp:40}))
  +bigT(T,34.15,38.1,960,190,'How do whales',{z:92})+bigT(T,35.9,38.1,960,330,'LIVE IN THE OCEAN?',{z:126,c:'#FFD23F'})},'i',.6]
 ]);

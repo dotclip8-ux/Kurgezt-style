@@ -10,7 +10,7 @@ const k_skull=(x,y,s,k,T)=>{const nx=lp(548,-150,k),ny=lp(-6,-196,k);const head=
  +`<path d="M${nx} ${ny}Q${f1(lp(400,-170,k))} ${f1(lp(2,-120,k))} ${f1(lp(150,-196,k))} ${f1(lp(4,-70,k))}Q-300 -8 -520 4" stroke="#8DF2FF" stroke-width="24" fill="none" stroke-linecap="round" opacity=".9"/><ellipse cx="${nx}" cy="${ny}" rx="36" ry="${f1(lp(24,17,k))}" fill="#12204A" stroke="#8DF2FF" stroke-width="11"/>`
  +[0,1,2].map(i=>{const p=(T*.8+i/3)%1;return`<circle cx="${f1(lp(nx,-520,p))}" cy="${f1(lp(ny,4,p)-Math.sin(p*Math.PI)*lp(8,-20,k))}" r="10" fill="#FFFFFF" opacity="${f1(Math.sin(p*Math.PI))}"/>`}).join(''))};
 S.s04=T=>shots(T,[
-[38.0,T=>{const u=T-38;return water('sun','deep',.25)+rays(T,{x:1200,a:.22,sp:600,n:8})+deeps(T)+lid(175,T,{a:.85})+snow(T,{a:.3,vy:-20})
+[38.0,T=>{const u=T-38;return water('sun','deep',.25)+rays(T,{x:1200,a:.22,sp:600,n:8})+deeps(T)+school(1500,860,16,170,70,T,{s:.6,c:['#8FD0F0','#5AA8D8'],seed:5})+reef(T,{a:.95})+lid(175,T,{a:.85})+snow(T,{a:.3,vy:-20})
  +look(960,540,1.0+u*.012,whale('hump',900+u*30,lp(800,610,EASE.soft(seg(u,.4,4.4))),.96,{t:T,amp:30,rot:-9,eye:T>40.6?'wide':'open'})+bubs(1330+u*30,lp(740,560,seg(u,.4,4.4)),T,{t0:40.2,rate:5,rise:200,r:13,sp:40}))
  +chapter(T,38.55,0)},'w',.5],
 [42.7,T=>{const half=(x0,c1,c2,inner)=>clipShape(`M${x0} 0h960v1080h-960z`,water(c1,c2,.3)+inner);
